@@ -101,3 +101,6 @@ Fasting timer with auto start/stop,nutrition,should,IF Tracker,no,
 Sunnah fasting reminders (Mon/Thu; white days; Arafah; Ashura; 6 Shawwal),engagement,should,clone-only,no,differentiator
 Fasting safety gate (pregnancy; T1 diabetes; under 18),safety,must,clone-only,no,required if fasting mode ships
 Body-stage claims (ketosis/autophagy timers),content,skip,IF Tracker,skip,unsupported claims
+Coach mode: trainer web dashboard + assign workout/meal plans + view client diaries (consented),b2b,could,Technogym/Mywellness,no,V2; distribution channel; design data model for sharing in V1
+Gym equipment QR/Bluetooth login,integrations,skip,Technogym,skip,vendor-specific; unreliable per reviews
+Class booking,b2b,skip,Technogym,skip,club systems
