@@ -38,3 +38,15 @@ Set/rep/weight logger + rest timer,fitness-mw,should,MuscleWiki,no,
 1RM calculator,fitness-mw,could,MuscleWiki,no,
 Body measurements tracking,progress,should,MuscleWiki,no,
 MuscleWiki videos and body map art,content,skip,MuscleWiki,skip,owned; API forbids rehosting
+Quick add calories/macros,nutrition,must,MyFitnessPal,no,
+Copy meal/day + saved meals + recent/frequent,nutrition,must,MyFitnessPal,no,biggest tap saver
+Recipe builder + import from URL,nutrition,should,MyFitnessPal,no,recipe tables exist
+Voice logging (Saudi dialect),ai,should,MyFitnessPal (Premium),no,LLM parse to food entries
+Macro goals in grams/% and per meal,nutrition,should,MyFitnessPal (Premium),no,
+Net carbs / keto mode,nutrition,could,MyFitnessPal,no,
+Intermittent fasting + Ramadan mode,nutrition,should,MyFitnessPal (Premium),no,prayer-time based window; differentiator
+Meal planner + grocery list,nutrition,could,MyFitnessPal (Premium+),no,
+Garmin/Fitbit integrations,integrations,could,MyFitnessPal,no,
+Weekly/nutrient reports + CSV export,progress,should,MyFitnessPal (Premium),no,
+Friends + diary sharing,social,could,MyFitnessPal,no,
+Verified badge on foods,nutrition,must,MyFitnessPal,no,their weakness; use confidence/is_reviewed

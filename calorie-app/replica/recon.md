@@ -163,3 +163,32 @@ Measurement    user_id, date, type (waist|chest|arm|thigh|hip|body_fat), value
 | C. خليط: B كأساس + تصوير 100-150 تمرين أساسي بأنفسنا (رجل/امرأة، بلبس محتشم يناسب السوق السعودي) | الأعلى في البداية | الأقل على المدى الطويل، وميزة تنافسية |
 
 التوصية: C. خريطة الجسم SVG نرسمها بأنفسنا (عمل يوم أو يومين)، لا نأخذها من أحد.
+
+---
+
+# إضافة: ميزات من MyFitnessPal (App Store id341232718)
+
+> المصدر: بحث ويب، لأن صفحة المتجر محجوبة في الجلسة. الأسعار الأمريكية: Premium بسعر 19.99$ شهريًا أو 79.99$ سنويًا، وPremium+ بسعر 24.99$ شهريًا أو 99.99$ سنويًا ([المدونة الرسمية](https://blog.myfitnesspal.com/myfitnesspal-membership-pricing-tiers/)، [FitBudd](https://www.fitbudd.com/post/myfitnesspal-app-cost)).
+
+## الفجوات: موجودة عندهم وغير موجودة في خطتنا
+
+| الميزة | عندهم | أولويتنا | ملاحظة |
+| --- | --- | --- | --- |
+| Quick Add: إدخال سعرات وماكروز مباشرة بلا بحث | مجاني | must | أسرع طريق للتسجيل |
+| نسخ وجبة أمس أو يوم كامل، وجبات محفوظة، الأحدث والأكثر استخدامًا | مجاني | must | أكبر موفّر للنقرات |
+| منشئ وصفات + استيراد وصفة من رابط | مجاني | should | جدول recipe موجود أصلًا في قاعدتنا |
+| تسجيل بالصوت | Premium | should | ميزة لنا: لهجة سعودية («أكلت صحن كبسة ونص») عبر LLM |
+| أهداف ماكروز بالغرام أو النسبة، وأهداف لكل وجبة | Premium | should | |
+| وضع Net Carbs / كيتو | مجاني | could | |
+| تتبع الصيام المتقطع | Premium | should | ميزة لنا: **وضع رمضان** (سحور وإفطار، نافذة الصيام من مواقيت الصلاة، تذكير الماء بعد الإفطار) |
+| مخطط وجبات + قائمة مشتريات | Premium+ | could | الربط مع التوصيل عندهم في أمريكا فقط |
+| ربط 40+ جهاز وتطبيق | مجاني | Apple Health/Health Connect = must، Garmin/Fitbit = could | |
+| تقارير غذائية وأسبوعية + تصدير CSV | Premium | should | |
+| أصدقاء ومشاركة اليوميات | مجاني | could | |
+| علامة «موثّق» على الطعام | مجاني | must | **نقطة ضعفهم**: قاعدة مفتوحة للمستخدمين مليئة بالأخطاء ([CSPI](https://www.cspinet.org/article/app-how-pick-food-tracking-app)، [دعمهم](https://support.myfitnesspal.com/hc/en-us/articles/360032273292-What-does-the-check-mark-mean)). عندنا الحقلان `confidence` و`is_reviewed` |
+
+## دروس من شكاوى مستخدميهم
+
+1. نقل الباركود خلف الاشتراك سنة 2022 كان أكبر سبب للتقييمات السيئة ([Digital Trends](https://digitaltrends.com/phones/myfitnesspal-barcode-scanning-not-free-premium-subscription)). القرار: **الباركود مجاني**.
+2. أي تحديث يزيد عدد النقرات في التسجيل يُعاقَب عليه ([Unstar](https://unstar.app/blog/is-myfitnesspal-premium-worth-it-paywall-app-reviews-2026)). القرار: نقيس عدد النقرات في F02 مع كل إصدار.
+3. الإدخالات الخاطئة من المستخدمين تفقد الثقة. القرار: أطعمة المستخدمين تبقى خاصة بصاحبها حتى تُراجع.
