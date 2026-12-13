@@ -1,0 +1,28 @@
+feature,area,priority,original,clone,notes
+Onboarding + daily kcal/macro target calc,onboarding,must,yes,no,Mifflin-St Jeor + activity
+Auth (Apple/Google/phone),account,must,yes,no,users complained about login bugs
+Food diary by meal,nutrition,must,yes,no,breakfast/lunch/dinner/snack
+Food search (AR/EN),nutrition,must,yes,no,fuzzy Arabic matching
+Serving units & quantity,nutrition,must,yes,no,
+Barcode scan,nutrition,must,yes,no,free in original; Open Food Facts
+Custom food entry,nutrition,must,yes,no,reviews: adding foods broke after update
+Restaurant menus (40+ chains),nutrition,should,yes,no,data must be sourced independently
+Water tracking,nutrition,should,yes,no,
+Weight log + chart,progress,must,yes,no,
+Reminders (meal/water/weight/activity),engagement,should,yes,no,local notifications
+Apple Health / Health Connect sync,integrations,should,yes,no,burned kcal adjusts target
+Recipes library (900+),content,could,yes,no,own content needed
+AI photo meal scan,ai,should,yes (Prime),no,vision LLM
+AI meal plan,ai,should,yes (Prime),no,LLM
+AI workout plan,ai,could,yes (Prime),no,LLM
+Exercise library (500+) + programs,fitness,should,yes,no,own videos needed
+Workout player (timer/rounds),fitness,should,yes,no,
+AI Trainer camera pose correction + rep count,fitness,could,yes,no,hardest; on-device pose model
+Challenges solo/friends/teams + leaderboard,social,could,yes,no,needs backend realtime
+Community feed,social,could,yes,no,moderation burden
+Trainer support (Prime),service,could,yes (Prime),no,human service
+Subscription monthly/yearly no trial,monetization,must,yes,no,StoreKit + Play Billing
+Arabic/English RTL,platform,must,yes,no,
+Original food database 120k,content,skip,yes,skip,owned data
+Original recipes/videos,content,skip,yes,skip,owned content
+Brand name and identity,brand,skip,yes,skip,trademark

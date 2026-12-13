@@ -1,0 +1,104 @@
+# Recon map: تطبيق حساب سعرات وتمارين (مرجع: مران / Miran, iOS id1396961211)
+
+> نبني الوظائف وتجربة الاستخدام فقط. الاسم والشعار والمحتوى (قاعدة الأطعمة، الوصفات، فيديوهات التمارين) ملك للتطبيق الأصلي ولن تُنسخ.
+
+## 1. النطاق
+
+- المنصة: iOS + Android (الأصل على المتجرين، عربي/إنجليزي).
+- الشريحة الأساسية (core loop): تسجيل الوجبات اليومية مقابل هدف سعرات محسوب ← متابعة الوزن ← تمارين.
+- الجمهور: مستخدم خليجي/سعودي يريد إنقاص الوزن بأكلات محلية.
+
+## 2. المصادر
+
+| المصدر | الحالة | ما أعطاه |
+| --- | --- | --- |
+| [App Store SA](https://apps.apple.com/sa/app/%D9%85%D8%B1%D8%A7%D9%86-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D9%85%D8%A7%D8%B1%D9%8A%D9%86/id1396961211) | محجوب من الشبكة، مقتطفات عبر البحث | الوصف، What's New (Apple Health، تذكيرات) |
+| [App Store US](https://apps.apple.com/us/app/%D9%85%D8%B1%D8%A7%D9%86-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D9%85%D8%A7%D8%B1%D9%8A%D9%86/id1396961211) | مقتطفات | أسعار IAP قديمة: شهري 5.99$، سنوي 34.99$ |
+| [miranapp.com](https://miranapp.com/) | مقتطفات | 120k+ طعام، 900+ وصفة، 500+ تمرين، 40+ مطعم، تقسيم المجاني/Prime |
+| [Google Play](https://play.google.com/store/apps/details?id=com.miranapp.trainee) | مقتطفات | مسح الوجبة بالصورة يشمل أكلات سعودية |
+| [topaitools](https://topaitools.com/tools/miran) | مقتطفات | AI Trainer، تصحيح الوضعية، عدّ التكرارات |
+| [Kimola review report](https://kimola.com/reports/unlock-user-insights-review-report-app-store-sa-157757) | مقتطفات | آراء المستخدمين |
+| حساب المستخدم الفعلي | لم يُستخدم | **أهم مصدر ناقص**: الشاشات والحالات الحقيقية |
+
+## 3. Screen inventory (مستنتج، يحتاج تأكيد بلقطات)
+
+| ID | الشاشة | الغرض | مكونات | ثقة |
+| --- | --- | --- | --- | --- |
+| S01 | Onboarding / الأسئلة | الجنس، العمر، الطول، الوزن، الهدف، النشاط | wizard, picker | مرجّح |
+| S02 | تسجيل دخول/حساب | Apple/Google/جوال | auth | مرجّح (شكاوى تسجيل دخول) |
+| S03 | الرئيسية / اليوم | حلقة السعرات، macros، الماء، وجبات اليوم | ring, progress bars | مرجّح |
+| S04 | يوميات الطعام | فطور/غداء/عشاء/سناك | list, + button | مؤكد |
+| S05 | بحث الأطعمة | بحث + نتائج + أطعمة حديثة/مفضلة | search, list | مؤكد |
+| S06 | تفاصيل طعام | الكمية، الوحدة، القيم الغذائية | stepper, unit picker | مرجّح |
+| S07 | مسح باركود | كاميرا | camera | مؤكد |
+| S08 | مسح وجبة بالصورة (Prime) | AI تقدير السعرات | camera, result card | مؤكد |
+| S09 | المطاعم | قائمة المطاعم ← المنيو | list | مؤكد |
+| S10 | إضافة طعام مخصص | نموذج | form | مرجّح (شكاوى) |
+| S11 | الوصفات | تصفح + تفاصيل | grid, detail | مؤكد |
+| S12 | خطة الأكل AI (Prime) | خطة يومية | plan view | مؤكد |
+| S13 | التمارين / البرامج | مكتبة + برامج (منزلي، حرق دهون، تعافي، قوام) | list, filters | مؤكد |
+| S14 | مشغّل التمرين | فيديو، مؤقت، جولات | player, timer | مرجّح |
+| S15 | AI Trainer كاميرا | تصحيح وضعية + عدّ تكرارات | camera + pose overlay | مؤكد |
+| S16 | التحديات | فردي/أصدقاء/فرق، لوحة متصدرين | leaderboard | مؤكد |
+| S17 | المجتمع | منشورات | feed | مؤكد (ورد في المجاني) |
+| S18 | الوزن والتقدم | رسم بياني للوزن | chart | مرجّح |
+| S19 | التذكيرات | وجبات، ماء، وزن، نشاط | toggles, time picker | مؤكد |
+| S20 | الإعدادات/الملف | الأهداف، اللغة، Apple Health | settings | مؤكد |
+| S21 | Paywall Prime | شهري/سنوي، بلا تجربة مجانية | plan cards | مؤكد |
+| S22 | دعم المدرب (Prime) | تواصل مع مدرب | chat؟ | تخمين للشكل |
+
+## 4. User flows
+
+- **F01 أول تشغيل**: S01 ← S02 ← حساب الهدف ← S03. (عدد خطوات الأصل غير معروف)
+- **F02 تسجيل وجبة بالبحث**: S03 ← S04 (+) ← S05 ← S06 ← حفظ. هدف: ≤4 نقرات.
+  edge: الطعام غير موجود ← S10؛ بحث بالعامية/إملاء مختلف.
+- **F03 باركود**: S04 ← S07 ← S06. edge: باركود غير معروف.
+- **F04 صورة وجبة**: S04 ← S08 ← تعديل النتيجة ← حفظ. edge: غير مشترك ← S21.
+- **F05 مطعم**: S05/S09 ← المطعم ← الصنف ← S06.
+- **F06 تمرين بالكاميرا**: S13 ← S15 ← ملخص (سعرات محروقة تُضاف لليوم).
+- **F07 تحدي**: S16 ← انضمام/إنشاء فريق ← تقدم ← لوحة متصدرين.
+- **F08 تسجيل الوزن**: إشعار ← S18 ← إدخال ← إعادة حساب الهدف.
+- **F09 اشتراك**: أي ميزة Prime ← S21 ← StoreKit/Play Billing.
+
+## 5. Components
+
+Calorie ring, macro bars, meal section card, food row, quantity stepper + unit picker, search bar, camera scanner (barcode / photo / pose), bottom tab bar (اليوم، التمارين، التحديات، المجتمع، الملف — تخمين)، paywall cards، leaderboard row، line chart، reminder toggle row، RTL layout.
+
+## 6. Inferred data model
+
+```
+User        id, gender, birth_date, height_cm, goal (lose|maintain|gain), activity_level,
+            target_weight, daily_kcal_target, macros_target, locale, is_prime   [مرجّح]
+WeightLog   user_id, date, kg                                                     [مرجّح]
+Food        id, name_ar, name_en, brand, barcode, restaurant_id?, kcal, protein,
+            carbs, fat, servings[] (unit, grams), source (system|user)            [مؤكد: S05,S07,S10]
+Restaurant  id, name, logo, items -> Food                                         [مؤكد]
+MealEntry   user_id, date, meal (breakfast|lunch|dinner|snack), food_id, qty, unit,
+            kcal_snapshot, source (search|barcode|photo|recipe)                   [مؤكد]
+WaterLog    user_id, date, ml                                                     [مرجّح]
+Recipe      id, title, image, ingredients, steps, kcal/serving                     [مؤكد]
+Exercise    id, name, video, muscle_group, met, pose_model?                        [مؤكد]
+Program     id, title, level, goal, days[] -> Exercise                             [مؤكد]
+WorkoutLog  user_id, date, exercise_id, reps, sets, duration, kcal_burned          [مرجّح]
+Challenge   id, type (solo|friends|team), metric, start, end; Team; Participant    [مؤكد]
+Post        community feed                                                         [تخمين للحقول]
+Reminder    user_id, type (meal|water|weight|activity), time                       [مؤكد]
+Subscription user_id, plan (monthly|yearly), store, expires_at                     [مؤكد]
+AIPlan      user_id, type (meal|workout), content json                             [مؤكد]
+```
+
+## 7. ما لا يمكن نسخه (skip)
+
+- قاعدة الـ120 ألف طعام وبيانات المطاعم: ملكهم. البديل: Open Food Facts (للباركود) + USDA + إدخال يدوي لأكلات سعودية + جمع بيانات المطاعم من مصادرها المنشورة رسميًا.
+- الوصفات والفيديوهات: نصنعها أو نرخّصها.
+- المجتمع والمستخدمون الحاليون.
+- الاسم «مران» وهويته البصرية.
+
+## 8. الحجم
+
+~22 شاشة، 9 flows، ~15 entity. **الحجم: L (ربع سنة)** إن بُني كاملًا. نسخة MVP (F01-F03, F05, F08, S18-S21) = M.
+
+الأجزاء الأصعب:
+1. قاعدة أطعمة عربية/سعودية جيدة (هي القيمة الحقيقية للأصل، وليست الكود).
+2. مسح الوجبة بالصورة (Vision LLM + تقدير الكمية).
+3. AI Trainer بالكاميرا (pose estimation على الجهاز + عدّ تكرارات لكل تمرين).
