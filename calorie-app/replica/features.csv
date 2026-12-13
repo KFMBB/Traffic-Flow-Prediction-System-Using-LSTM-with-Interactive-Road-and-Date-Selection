@@ -66,3 +66,11 @@ Weight + body fat goals with trend charts (7-day moving average),progress,must,F
 Family profiles on one account,account,could,FITINDEX,no,
 Katch-McArdle calorie target when body fat known,nutrition,should,clone-only,no,
 Muscle-loss alert (lean mass dropping),progress,could,clone-only,no,
+Daily health score (food+steps+sleep+water+workout),engagement,should,Withings,no,
+Sleep / resting HR / BP display from Health (read-only),integrations,should,Withings,no,display only; no interpretation
+Monthly + Ramadan shareable summary,engagement,should,Withings (Withings+),no,
+AI coach chat over user's own data,ai,should,Withings (Withings+),no,no diagnosis; guardrails
+Guided programs 4-8 weeks (weight/sleep/nutrition/activity),content,could,Withings (Withings+),no,
+Longevity scores,ai,skip,Withings (Withings+),skip,unsupported health claims
+Cardiologist ECG review / clinical BP,medical,skip,Withings,skip,medical device regulation (SFDA)
+Direct device pairing,integrations,skip,Withings,skip,use Apple Health / Health Connect as device layer
