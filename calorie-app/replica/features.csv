@@ -50,3 +50,12 @@ Garmin/Fitbit integrations,integrations,could,MyFitnessPal,no,
 Weekly/nutrient reports + CSV export,progress,should,MyFitnessPal (Premium),no,
 Friends + diary sharing,social,could,MyFitnessPal,no,
 Verified badge on foods,nutrition,must,MyFitnessPal,no,their weakness; use confidence/is_reviewed
+Step counter + distance + kcal (HealthKit/Health Connect),activity,must,StepsApp,no,
+Daily step goal ring + history charts,activity,must,StepsApp,no,
+Custom step goals,activity,must,StepsApp (Pro),no,free in clone
+Home/lock screen widgets,activity,should,StepsApp (Pro),no,native WidgetKit/Glance needed
+Apple Watch app + complication + GPS workouts,activity,could,StepsApp,no,separate watchOS target
+Workout intensity analysis (heart rate),activity,could,StepsApp (Pro),no,
+Step leaderboards daily/weekly + shared challenges,social,should,StepsApp,no,merge with challenges
+Streaks + motivational nudges,engagement,should,StepsApp,no,
+Steps add to daily calorie budget (toggle),nutrition,should,clone-only,no,integration advantage
