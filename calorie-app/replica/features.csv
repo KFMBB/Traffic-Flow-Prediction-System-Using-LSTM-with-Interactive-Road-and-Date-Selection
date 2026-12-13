@@ -91,3 +91,8 @@ HRV-based recovery/stress trend from Apple Health (watch users),wellbeing,could,
 High-stress nudge -> breathing exercise from DB,wellbeing,should,StressWatch,no,content exists in DB
 Mood check-in (5 faces),wellbeing,should,StressWatch,no,
 Stress/sleep vs eating insights (emotional eating),ai,should,clone-only,no,differentiator
+Readiness-adaptive activity goal,activity,should,Oura,no,bad sleep -> lower step goal + yoga suggestion
+Arabic AI advisor with personal plans,ai,should,Oura (membership),no,Oura Advisor is English-only
+Cycle-aware weight/calorie messaging (from Apple Health),wellbeing,could,Oura,no,on-device only; explicit consent; PDPL sensitive data
+Glucose/CGM meal response,medical,skip,Oura,skip,medical device
+Trying-to-conceive features,medical,skip,Oura,skip,medical claims
