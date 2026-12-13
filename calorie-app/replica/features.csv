@@ -104,3 +104,13 @@ Body-stage claims (ketosis/autophagy timers),content,skip,IF Tracker,skip,unsupp
 Coach mode: trainer web dashboard + assign workout/meal plans + view client diaries (consented),b2b,could,Technogym/Mywellness,no,V2; distribution channel; design data model for sharing in V1
 Gym equipment QR/Bluetooth login,integrations,skip,Technogym,skip,vendor-specific; unreliable per reviews
 Class booking,b2b,skip,Technogym,skip,club systems
+Blood pressure daily log + Apple Health read/write + trends,health,must,owner,no,display only; emergency safety message
+Doctor PDF report (BP/glucose/weight 30/90 days),health,must,owner,no,
+Weekly weight report,progress,must,owner,no,
+Blood glucose (optional) + show next to preceding meal,health,should,owner,no,no insulin dosing
+Lab report upload + AI extraction + user confirmation + LOINC mapping,health,should,owner,no,V1.2; PDPL sensitive; legal review
+Strength log (sets/reps/weight) + progressive overload,fitness,must,owner,no,
+AI workout coach chat: session fitted to available gym time,ai,must,owner,no,V1.1; exercises only from DB
+AI coach voice during workout (done / how many left / swap exercise),ai,should,owner,no,V1.2; STT+TTS cost
+AI weekly workout plan + diet plan from local DB foods,ai,must,owner,no,V1.1; rule-checked
+GPS walk/run/ride tracking with route to Apple Health,activity,should,owner,no,V1.1; background location review
