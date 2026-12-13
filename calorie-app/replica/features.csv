@@ -96,3 +96,8 @@ Arabic AI advisor with personal plans,ai,should,Oura (membership),no,Oura Adviso
 Cycle-aware weight/calorie messaging (from Apple Health),wellbeing,could,Oura,no,on-device only; explicit consent; PDPL sensitive data
 Glucose/CGM meal response,medical,skip,Oura,skip,medical device
 Trying-to-conceive features,medical,skip,Oura,skip,medical claims
+Fasting mode: Ramadan + sunnah fasts + 16:8/18:6/OMAD/custom,nutrition,should,IF Tracker,no,extends Ramadan engine; hijri calendar
+Fasting timer with auto start/stop,nutrition,should,IF Tracker,no,
+Sunnah fasting reminders (Mon/Thu; white days; Arafah; Ashura; 6 Shawwal),engagement,should,clone-only,no,differentiator
+Fasting safety gate (pregnancy; T1 diabetes; under 18),safety,must,clone-only,no,required if fasting mode ships
+Body-stage claims (ketosis/autophagy timers),content,skip,IF Tracker,skip,unsupported claims
