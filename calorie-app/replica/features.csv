@@ -81,3 +81,9 @@ Forgiving streak (hearts),engagement,should,Seven,no,free in clone
 Badges + achievements,engagement,could,Seven (7 Club),no,
 Group workouts with friends,social,could,Seven,no,
 Low-impact/no-jump office workouts,fitness,should,clone-only,no,local fit
+Water goal from weight + activity + weather heat,nutrition,must,Water Reminder,no,heat adjustment is local differentiator
+Smart water reminders (wake-sleep interval; stop at goal),engagement,must,Water Reminder,no,
+Drink types with water/caffeine/sugar from DB,nutrition,should,Water Reminder,no,DB already has water_g and caffeine_mg
+Ramadan hydration schedule (iftar to suhoor),nutrition,should,clone-only,no,
+Daily caffeine total + 400mg warning,nutrition,could,clone-only,no,
+Water quick-add widget,engagement,should,Water Reminder (Premium),no,
