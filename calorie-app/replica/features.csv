@@ -87,3 +87,7 @@ Drink types with water/caffeine/sugar from DB,nutrition,should,Water Reminder,no
 Ramadan hydration schedule (iftar to suhoor),nutrition,should,clone-only,no,
 Daily caffeine total + 400mg warning,nutrition,could,clone-only,no,
 Water quick-add widget,engagement,should,Water Reminder (Premium),no,
+HRV-based recovery/stress trend from Apple Health (watch users),wellbeing,could,StressWatch,no,7-day trend only; wellness not medical
+High-stress nudge -> breathing exercise from DB,wellbeing,should,StressWatch,no,content exists in DB
+Mood check-in (5 faces),wellbeing,should,StressWatch,no,
+Stress/sleep vs eating insights (emotional eating),ai,should,clone-only,no,differentiator
