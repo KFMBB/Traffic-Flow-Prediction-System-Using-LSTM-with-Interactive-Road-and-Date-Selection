@@ -74,3 +74,10 @@ Guided programs 4-8 weeks (weight/sleep/nutrition/activity),content,could,Within
 Longevity scores,ai,skip,Withings (Withings+),skip,unsupported health claims
 Cardiologist ECG review / clinical BP,medical,skip,Withings,skip,medical device regulation (SFDA)
 Direct device pairing,integrations,skip,Withings,skip,use Apple Health / Health Connect as device layer
+Ready-made short workouts (7-min HIIT etc.),fitness,must,Seven,no,needs workout + workout_item tables
+Workout player with countdown + Arabic voice coach,fitness,must,Seven,no,
+Personalized plan by goal/level,fitness,should,Seven (7 Club),no,overlaps routine generator
+Forgiving streak (hearts),engagement,should,Seven,no,free in clone
+Badges + achievements,engagement,could,Seven (7 Club),no,
+Group workouts with friends,social,could,Seven,no,
+Low-impact/no-jump office workouts,fitness,should,clone-only,no,local fit
