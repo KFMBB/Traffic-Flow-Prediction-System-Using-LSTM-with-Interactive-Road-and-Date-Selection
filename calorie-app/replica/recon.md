@@ -102,3 +102,64 @@ AIPlan      user_id, type (meal|workout), content json                          
 1. قاعدة أطعمة عربية/سعودية جيدة (هي القيمة الحقيقية للأصل، وليست الكود).
 2. مسح الوجبة بالصورة (Vision LLM + تقدير الكمية).
 3. AI Trainer بالكاميرا (pose estimation على الجهاز + عدّ تكرارات لكل تمرين).
+
+---
+
+# إضافة: ميزات من MuscleWiki (musclewiki.com)
+
+> الهدف: دمج طريقة تصفح التمارين حسب العضلة داخل قسم التمارين (S13). لا ننسخ الفيديوهات ولا رسومات الجسم.
+
+## الميزات المرصودة
+
+| الميزة | مجاني/Premium عندهم | المصدر |
+| --- | --- | --- |
+| خريطة جسم تفاعلية (أمام/خلف): تضغط العضلة فتظهر تمارينها | أساسية مجانًا، كاملة في Premium | [gopremium](https://musclewiki.com/gopremium)، [greatist](https://greatist.com/move/this-cool-website-tells-you-exactly-how-to-work-any-muscle) |
+| فلتر حسب المعدات المتاحة (dumbbell, barbell, bodyweight, kettlebell, cables, bands, machine…) | بعض الفلاتر Premium | [Google Play](https://play.google.com/store/apps/details/MuscleWiki_App?id=com.musclewiki.macro&hl=en_CA) |
+| مكتبة 1,700-2,000 تمرين بفيديو + خطوات مكتوبة | مجاني | [gopremium](https://musclewiki.com/gopremium)، [App Store](https://apps.apple.com/us/app/musclewiki-app/id1096827640) |
+| اختيار الجنس (فيديوهات بنموذج رجل/امرأة) | مجاني | [webiano](https://webiano.digital/musclewiki-is-the-gym-shortcut-the-web-was-missing/) [مرجّح] |
+| مستوى الصعوبة (Novice / Beginner / Intermediate / Advanced) | مجاني | [workouts](https://musclewiki.com/workouts?page=6) |
+| مولّد تمارين (Workout / Routine Generator) حسب الهدف والمستوى | Premium | [beehiiv](https://musclewiki.beehiiv.com/p/unleash-perfect-workout-musclewikis-new-feature) |
+| بناء روتين خاص + تتبع الجلسات (sets/reps/weight) | — | [App Store](https://apps.apple.com/us/app/musclewiki-app/id1096827640) |
+| حاسبات: سعرات، macros، 1RM | — | [App Store](https://apps.apple.com/us/app/musclewiki-app/id1096827640) |
+| قياسات الجسم (Measurements) | — | [App Store](https://apps.apple.com/us/app/musclewiki-app/id1096827640) |
+| تجربة مجانية 7 أيام للـPremium | — | [gopremium](https://musclewiki.com/gopremium) |
+
+## شاشات جديدة
+
+| ID | الشاشة | ملاحظات |
+| --- | --- | --- |
+| S23 | خريطة الجسم (Body Map) أمام/خلف | SVG خاص بنا، كل عضلة path قابل للضغط |
+| S24 | قائمة تمارين العضلة | فلاتر: معدات، صعوبة، جنس النموذج |
+| S25 | تفاصيل التمرين | فيديو loop، خطوات، العضلات الأساسية/الثانوية مظللة على الخريطة |
+| S26 | مولّد التمارين | المدخلات: الهدف، المستوى، المدة، المعدات، العضلات ← روتين |
+| S27 | بناء روتين + Workout logger | sets/reps/weight، مؤقت راحة، سجل أوزان سابقة |
+| S28 | الحاسبات | 1RM (Epley/Brzycki) — السعرات والـmacros موجودة أصلًا من onboarding |
+| S29 | القياسات | خصر، صدر، ذراع، نسبة دهون… مع رسم بياني |
+
+## Flows جديدة
+
+- **F10 تمرين لعضلة**: S13 ← S23 (ضغط العضلة) ← S24 (فلتر معدات) ← S25 ← إضافة لروتين. هدف: 3 نقرات.
+- **F11 توليد روتين**: S26 ← معاينة ← حفظ ← S27 (تشغيل وتسجيل) ← السعرات المحروقة تُضاف لليوم (S03).
+- **F12 قياسات**: S29 ← إدخال ← رسم بياني بجانب الوزن (S18).
+
+## Data model إضافي
+
+```
+Muscle         id, name_ar, name_en, side (front|back), svg_path_id, parent_group
+Equipment      id, name_ar, name_en
+Exercise  (+)  primary_muscles[], secondary_muscles[], equipment_id, difficulty,
+               steps_ar[], steps_en[], video_male, video_female, category (strength|stretch|cardio)
+Routine        id, user_id, name, source (manual|generated), days[] -> RoutineExercise(sets, reps, rest)
+SetLog         workout_log_id, exercise_id, set_no, reps, weight_kg, rpe?
+Measurement    user_id, date, type (waist|chest|arm|thigh|hip|body_fat), value
+```
+
+## مصدر محتوى التمارين: القرار الأهم
+
+| الخيار | التكلفة | المخاطرة |
+| --- | --- | --- |
+| A. MuscleWiki API المرخّص ([الشروط](https://api.musclewiki.com/api-terms)) | اشتراك API | ممنوع تخزين الفيديوهات على سيرفراتنا، إلزامي ذكر "Exercise data and videos provided by MuscleWiki.com"، الترخيص قابل للإلغاء ⇒ قسم التمارين كله رهينة طرف ثالث |
+| B. قواعد مفتوحة (wger CC-BY-SA، free-exercise-db) + صور/فيديو نصنعها تدريجيًا | وقت إنتاج المحتوى | جودة أقل في البداية |
+| C. خليط: B كأساس + تصوير 100-150 تمرين أساسي بأنفسنا (رجل/امرأة، بلبس محتشم يناسب السوق السعودي) | الأعلى في البداية | الأقل على المدى الطويل، وميزة تنافسية |
+
+التوصية: C. خريطة الجسم SVG نرسمها بأنفسنا (عمل يوم أو يومين)، لا نأخذها من أحد.

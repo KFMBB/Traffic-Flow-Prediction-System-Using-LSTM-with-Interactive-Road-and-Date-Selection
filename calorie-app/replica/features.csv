@@ -26,3 +26,15 @@ Arabic/English RTL,platform,must,yes,no,
 Original food database 120k,content,skip,yes,skip,owned data
 Original recipes/videos,content,skip,yes,skip,owned content
 Brand name and identity,brand,skip,yes,skip,trademark
+Interactive body map front/back (tap muscle),fitness-mw,must,MuscleWiki,no,own SVG
+Exercise list per muscle,fitness-mw,must,MuscleWiki,no,
+Equipment filter,fitness-mw,must,MuscleWiki,no,
+Difficulty filter,fitness-mw,should,MuscleWiki,no,
+Male/female demo videos,fitness-mw,should,MuscleWiki,no,content production cost
+Exercise detail: steps + primary/secondary muscles highlighted,fitness-mw,must,MuscleWiki,no,
+Workout/routine generator,fitness-mw,should,MuscleWiki (Premium),no,rule-based first then LLM
+Custom routine builder,fitness-mw,should,MuscleWiki,no,
+Set/rep/weight logger + rest timer,fitness-mw,should,MuscleWiki,no,
+1RM calculator,fitness-mw,could,MuscleWiki,no,
+Body measurements tracking,progress,should,MuscleWiki,no,
+MuscleWiki videos and body map art,content,skip,MuscleWiki,skip,owned; API forbids rehosting
