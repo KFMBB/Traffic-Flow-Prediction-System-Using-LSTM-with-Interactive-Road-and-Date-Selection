@@ -114,3 +114,10 @@ AI workout coach chat: session fitted to available gym time,ai,must,owner,no,V1.
 AI coach voice during workout (done / how many left / swap exercise),ai,should,owner,no,V1.2; STT+TTS cost
 AI weekly workout plan + diet plan from local DB foods,ai,must,owner,no,V1.1; rule-checked
 GPS walk/run/ride tracking with route to Apple Health,activity,should,owner,no,V1.1; background location review
+Mood check-in: emotion grid (energy x feeling) + intensity + cause tags,wellbeing,must,owner,no,V1
+Mood journal note (text; voice later) with optional Face ID lock,wellbeing,must,owner,no,V1 text; encrypted on device
+Apple Health State of Mind read/write,integrations,should,owner,no,V1
+Energy level auto-estimate from HRV/RHR/sleep vs 14-day baseline + 1 nudge/day,wellbeing,should,owner,no,V1.2; energy only not emotion
+Mood vs food/sleep/exercise/fasting insights,ai,should,owner,no,V1.1; differentiator
+Mood-based action suggestion (breathing/walk),wellbeing,should,owner,no,V1.1; content in DB
+Persistent low-mood support message with official hotline,safety,must,owner,no,verify number with MoH
