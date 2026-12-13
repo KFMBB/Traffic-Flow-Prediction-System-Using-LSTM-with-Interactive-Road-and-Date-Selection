@@ -1,0 +1,157 @@
+key,usda_description,name_ar,aliases_ar
+rice_white_raw,"Rice, white, long-grain, regular, raw, enriched",أرز أبيض (ني),رز|عيش|أرز بسمتي
+rice_white_cooked,"Rice, white, long-grain, regular, enriched, cooked",أرز أبيض مطبوخ,رز مطبوخ|عيش أبيض
+rice_brown_raw,"Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",أرز بني (ني),رز بني
+lamb_shoulder_raw,"Lamb, New Zealand, imported, frozen, shoulder, whole (arm and blade), separable lean and fat, trimmed to 1/8"" fat, raw",لحم غنم كتف (ني),لحم خروف|لحم حاشي|ذبيحة
+lamb_leg_raw,"Lamb, New Zealand, imported, frozen, leg, whole (shank and sirloin), separable lean and fat, trimmed to 1/8"" fat, raw",لحم غنم فخذ (ني),فخذ خروف
+lamb_ground_raw,"Lamb, ground, raw",لحم غنم مفروم,
+lamb_liver_raw,"Lamb, variety meats and by-products, liver, raw",كبدة غنم,كبده
+goat_raw,"Game meat, goat, raw",لحم ماعز,لحم تيس|سمين
+chicken_whole_raw,"Chicken, broilers or fryers, meat and skin, raw",دجاج بالجلد (ني),دجاج|فراخ
+chicken_breast_raw,"Chicken, broilers or fryers, breast, meat and skin, raw",صدر دجاج بالجلد,
+chicken_breast_skinless_raw,"Chicken, broilers or fryers, breast, skinless, boneless, meat only, with added solution, raw",صدر دجاج بدون جلد,فيليه دجاج
+chicken_thigh_raw,"Chicken, broilers or fryers, thigh, meat and skin, raw",أفخاذ دجاج,ورك دجاج
+chicken_liver_raw,"Chicken, broilers or fryers, giblets, raw",كبدة وقوانص دجاج,
+beef_ground_85_raw,"Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)",لحم بقري مفروم 15% دهن,لحم مفروم
+beef_chuck_raw,"Beef, chuck, arm pot roast, separable lean and fat, trimmed to 1/8"" fat, choice, raw",لحم بقري (ني),لحم عجل
+beef_lean_raw,"Beef, round, eye of round steak, boneless, separable lean only, trimmed to 0"" fat, all grades, raw",لحم بقري أحمر قليل الدهن,ستيك
+beef_liver_raw,"Beef, variety meats and by-products, liver, raw",كبدة بقري,
+fish_grouper_raw,"Fish, grouper, mixed species, raw",سمك هامور,هامور
+fish_kingfish_raw,"Fish, mackerel, king, raw",سمك كنعد,كنعد|ديراك
+fish_seabass_raw,"Fish, sea bass, mixed species, raw",سمك قاروص,سيباس|شعري
+fish_tilapia_raw,"Fish, tilapia, raw",سمك بلطي,بلطي
+fish_salmon_raw,"Fish, salmon, Atlantic, farmed, raw",سلمون,
+fish_shark_raw,"Fish, shark, mixed species, raw",سمك قرش,جرجور
+fish_tuna_canned,"Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",تونة معلبة بالماء,تونه
+shrimp_raw,"Crustaceans, shrimp, raw",روبيان,جمبري|ربيان
+egg_raw,"Egg, whole, raw, fresh",بيض,بيضة
+milk_whole,"Milk, whole, 3.25% milkfat, with added vitamin D",حليب كامل الدسم,حليب
+milk_lowfat,"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",حليب قليل الدسم,
+milk_evaporated,"Milk, evaporated, 2% fat, with added vitamin A and vitamin D",حليب مبخر,حليب أبو قوس
+milk_condensed,"Milk, canned, condensed, sweetened",حليب مكثف محلى,
+milk_powder,"Milk, dry, whole, with added vitamin D",حليب بودرة,
+yogurt_whole,"Yogurt, plain, whole milk",زبادي كامل الدسم,روب|لبن زبادي
+yogurt_lowfat,"Yogurt, plain, low fat",زبادي قليل الدسم,
+yogurt_greek,"Yogurt, Greek, plain, lowfat",زبادي يوناني,
+labneh_proxy,"Cheese, cream, low fat",لبنة (تقريبية),لبنه
+cheese_feta,"Cheese, feta",جبن فيتا,جبنة بيضاء
+cheese_mozzarella,"Cheese, mozzarella, whole milk",جبن موزاريلا,موزريلا
+cheese_cheddar,"Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",جبن شيدر,شيدر
+cheese_cream,"Cheese, cream",جبن كريمي,كريم تشيز
+cheese_spread,"Cheese spread, cream cheese base",جبن مثلثات/قابل للدهن,جبنة كيري
+cheese_parmesan,"Cheese, parmesan, grated",جبن بارميزان,
+cream_heavy,"Cream, fluid, heavy whipping",كريمة طبخ,قشطة
+butter,"Butter, salted",زبدة,
+ghee,"Butter oil, anhydrous",سمن بقري,سمن|سمن بلدي
+oil_vegetable,"Oil, vegetable, soybean, refined",زيت نباتي,زيت
+oil_olive,"Oil, olive, salad or cooking",زيت زيتون,
+oil_canola,"Oil, canola",زيت كانولا,
+onion,"Onions, raw",بصل,
+tomato,"Tomatoes, red, ripe, raw, year round average",طماطم,بندورة
+tomato_paste,"Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",معجون طماطم,صلصة
+garlic,"Garlic, raw",ثوم,
+carrot,"Carrots, raw",جزر,
+potato,"Potatoes, white, flesh and skin, raw",بطاطس,بطاطا
+eggplant,"Eggplant, raw",باذنجان,بيتنجان
+zucchini,"Squash, summer, zucchini, includes skin, raw",كوسا,
+pumpkin,"Squash, winter, all varieties, raw",قرع,قرع عسلي
+okra,"Okra, raw",بامية,
+spinach,"Spinach, raw",سبانخ,
+peas,"Peas, green, raw",بازلاء,بسلة
+pepper_green,"Peppers, sweet, green, raw",فلفل رومي أخضر,فلفل بارد
+pepper_red,"Peppers, sweet, red, raw",فلفل رومي أحمر,
+pepper_chili,"Peppers, hot chili, green, raw",فلفل حار,شطة خضراء
+cucumber,"Cucumber, with peel, raw",خيار,
+lettuce,"Lettuce, cos or romaine, raw",خس,
+cabbage,"Cabbage, raw",ملفوف,كرنب
+cauliflower,"Cauliflower, raw",زهرة,قرنبيط
+mushroom,"Mushrooms, white, raw",فطر,مشروم
+corn,"Corn, sweet, yellow, raw",ذرة,
+parsley,"Parsley, fresh",بقدونس,
+coriander_fresh,"Coriander (cilantro) leaves, raw",كزبرة خضراء,
+mint,"Spearmint, fresh",نعناع,
+lemon_juice,"Lemon juice, raw",عصير ليمون,ليمون
+lime_juice,"Lime juice, raw",عصير لومي,
+chickpeas_dry,"Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",حمص حب (ناشف),
+chickpeas_canned,"Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids",حمص مسلوق,حمص معلب
+fava_canned,"Broadbeans (fava beans), mature seeds, canned",فول مدمس معلب,فول
+fava_dry,"Broadbeans (fava beans), mature seeds, raw",فول ناشف,
+lentils_red,"Lentils, pink or red, raw",عدس أحمر,عدس مجروش
+lentils_brown,"Lentils, raw",عدس بني,عدس حب
+kidney_beans_canned,"Beans, kidney, red, mature seeds, canned, drained solids",فاصوليا حمراء,
+white_beans_dry,"Beans, white, mature seeds, raw",فاصوليا بيضاء,
+bulgur,"Bulgur, dry",برغل,جريش (تقريبي)
+wheat_whole,"Wheat, hard red winter",قمح حب,هريس|بر
+barley,"Barley, pearled, raw",شعير,
+oats,"Oats (Includes foods for USDA's Food Distribution Program)",شوفان,
+flour_white,"Wheat flour, white, all-purpose, enriched, bleached",دقيق أبيض,طحين
+flour_whole,"Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)",دقيق بر/أسمر,طحين أسمر
+semolina,"Semolina, enriched",سميد,
+pasta_dry,"Pasta, dry, enriched",معكرونة (ناشفة),مكرونة|شعيرية
+cornstarch,"Cornstarch",نشا ذرة,نشا
+yeast,"Leavening agents, yeast, baker's, active dry",خميرة,
+baking_powder,"Leavening agents, baking powder, double-acting, straight phosphate",بيكنج باودر,
+bread_pita,"Bread, pita, white, enriched",خبز عربي أبيض,خبز شامي|خبز لبناني
+bread_pita_whole,"Bread, pita, whole-wheat",خبز عربي أسمر,خبز بر
+bread_white,"Bread, white, commercially prepared (includes soft bread crumbs)",خبز توست أبيض,توست
+bread_whole,"Bread, whole-wheat, commercially prepared",خبز توست أسمر,توست بر
+bread_naan,"Bread, naan, plain, commercially prepared, refrigerated",خبز نان,خبز تنور
+tortilla_flour,"Tortillas, ready-to-bake or -fry, flour, shelf stable",خبز تورتيلا,خبز صاج (تقريبي)|خبز رقاق
+phyllo,"Phyllo dough",عجينة فيلو,عجينة كنافة (تقريبي)
+puff_pastry,"Puff pastry, frozen, ready-to-bake",عجينة بف باستري,
+sugar,"Sugars, granulated",سكر,
+honey,"Honey",عسل,
+molasses,"Molasses",دبس,دبس تمر (تقريبي)
+dates_medjool,"Dates, medjool",تمر مجهول,تمر
+dates_deglet,"Dates, deglet noor",تمر (دقلة),تمر سكري (تقريبي)|تمر خلاص (تقريبي)
+raisins,"Raisins, golden, seedless",زبيب,
+apricot_dried,"Apricots, dried, sulfured, uncooked",مشمش مجفف,قمر الدين (تقريبي)
+figs_dried,"Figs, dried, uncooked",تين مجفف,
+almonds,"Nuts, almonds",لوز,
+pine_nuts,"Nuts, pine nuts, dried",صنوبر,
+pistachio,"Nuts, pistachio nuts, raw",فستق حلبي,فستق
+cashew,"Nuts, cashew nuts, raw",كاجو,
+walnuts,"Nuts, walnuts, english",جوز,عين الجمل
+peanuts,"Peanuts, all types, raw",فول سوداني,
+coconut_desiccated,"Nuts, coconut meat, dried (desiccated), not sweetened",جوز هند مبشور,
+tahini,"Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)",طحينة,طحينه
+sesame,"Seeds, sesame seeds, whole, dried",سمسم,
+olives,"Olives, ripe, canned (small-extra large)",زيتون,
+pickles,"Pickles, cucumber, sour",مخلل خيار,مخللات
+ketchup,"Catsup",كاتشب,
+mayonnaise,"Salad dressing, mayonnaise, regular",مايونيز,
+mustard,"Mustard, prepared, yellow",مسطردة,
+vinegar,"Vinegar, distilled",خل,
+salt,"Salt, table",ملح,
+spice_cardamom,"Spices, cardamom",هيل,حبهان
+spice_cumin,"Spices, cumin seed",كمون,
+spice_turmeric,"Spices, turmeric, ground",كركم,
+spice_cinnamon,"Spices, cinnamon, ground",قرفة,دارسين
+spice_pepper,"Spices, pepper, black",فلفل أسود,
+spice_cloves,"Spices, cloves, ground",قرنفل,مسمار
+spice_coriander,"Spices, coriander seed",كزبرة ناشفة,
+spice_paprika,"Spices, paprika",بابريكا,
+spice_ginger,"Spices, ginger, ground",زنجبيل,
+spice_saffron,"Spices, saffron",زعفران,
+spice_bay,"Spices, bay leaf",ورق غار,
+coffee_brewed,"Beverages, coffee, brewed, prepared with tap water",قهوة (مُحضّرة),قهوة سوداء|قهوة أمريكية
+espresso,"Beverages, coffee, brewed, espresso, restaurant-prepared",إسبريسو,
+cocoa,"Cocoa, dry powder, unsweetened",كاكاو,
+chocolate_milk,"Candies, milk chocolate",شوكولاتة بالحليب,
+chocolate_dark,"Chocolate, dark, 60-69% cacao solids",شوكولاتة داكنة,
+peanut_butter,"Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",زبدة فول سوداني,
+avocado,"Avocados, raw, all commercial varieties",أفوكادو,
+banana,"Bananas, raw",موز,
+apple,"Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",تفاح,
+orange,"Oranges, raw, all commercial varieties",برتقال,
+mango,"Mangos, raw",مانجو,منجا
+watermelon,"Watermelon, raw",بطيخ أحمر,حبحب
+cantaloupe,"Melons, cantaloupe, raw",شمام,
+grapes,"Grapes, red or green (European type, such as Thompson seedless), raw",عنب,
+strawberry,"Strawberries, raw",فراولة,فراوله
+pomegranate,"Pomegranates, raw",رمان,
+pineapple,"Pineapple, raw, all varieties",أناناس,
+guava,"Guavas, common, raw",جوافة,
+green_beans,"Beans, snap, green, raw",فاصوليا خضراء,
+tea_brewed,"Beverages, tea, black, brewed, prepared with tap water",شاي (مُحضّر),شاهي
+water,"Beverages, water, tap, drinking",ماء,موية

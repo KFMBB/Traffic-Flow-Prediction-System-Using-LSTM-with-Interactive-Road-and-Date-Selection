@@ -1,0 +1,3852 @@
+{
+ "_note": "Standard home recipes written for nutrition calculation. Grams are raw edible weight (boneless). yield_g = estimated cooked weight of the whole batch. Values are computed from USDA ingredients and must be reviewed by a nutritionist before being shown as verified.",
+ "dishes": [
+  {
+   "id": "kabsa_chicken",
+   "name_ar": "كبسة دجاج",
+   "name_en": "Chicken Kabsa",
+   "aliases_ar": [
+    "كبسه دجاج",
+    "مكبوس دجاج"
+   ],
+   "cuisine": "saudi",
+   "category": "rice_dishes",
+   "yield_g": 2600,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن متوسط",
+    "grams": 430
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     600
+    ],
+    [
+     "chicken_whole_raw",
+     1100
+    ],
+    [
+     "onion",
+     200
+    ],
+    [
+     "tomato",
+     250
+    ],
+    [
+     "tomato_paste",
+     30
+    ],
+    [
+     "oil_vegetable",
+     60
+    ],
+    [
+     "carrot",
+     100
+    ],
+    [
+     "raisins",
+     40
+    ],
+    [
+     "almonds",
+     30
+    ],
+    [
+     "garlic",
+     15
+    ],
+    [
+     "salt",
+     15
+    ],
+    [
+     "spice_cardamom",
+     3
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "spice_cinnamon",
+     2
+    ],
+    [
+     "spice_pepper",
+     2
+    ],
+    [
+     "spice_cloves",
+     1
+    ],
+    [
+     "spice_bay",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "kabsa_lamb",
+   "name_ar": "كبسة لحم",
+   "name_en": "Lamb Kabsa",
+   "aliases_ar": [
+    "كبسه لحم",
+    "مكبوس لحم"
+   ],
+   "cuisine": "saudi",
+   "category": "rice_dishes",
+   "yield_g": 2500,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن متوسط",
+    "grams": 420
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     600
+    ],
+    [
+     "lamb_shoulder_raw",
+     1000
+    ],
+    [
+     "onion",
+     200
+    ],
+    [
+     "tomato",
+     250
+    ],
+    [
+     "tomato_paste",
+     30
+    ],
+    [
+     "oil_vegetable",
+     50
+    ],
+    [
+     "carrot",
+     100
+    ],
+    [
+     "raisins",
+     40
+    ],
+    [
+     "almonds",
+     30
+    ],
+    [
+     "garlic",
+     15
+    ],
+    [
+     "salt",
+     15
+    ],
+    [
+     "spice_cardamom",
+     3
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "spice_cinnamon",
+     2
+    ],
+    [
+     "spice_pepper",
+     2
+    ],
+    [
+     "spice_cloves",
+     1
+    ],
+    [
+     "spice_bay",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "mandi_chicken",
+   "name_ar": "مندي دجاج",
+   "name_en": "Chicken Mandi",
+   "aliases_ar": [
+    "مندى دجاج"
+   ],
+   "cuisine": "saudi",
+   "category": "rice_dishes",
+   "yield_g": 2500,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن متوسط",
+    "grams": 420
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     600
+    ],
+    [
+     "chicken_whole_raw",
+     1200
+    ],
+    [
+     "onion",
+     100
+    ],
+    [
+     "ghee",
+     40
+    ],
+    [
+     "oil_vegetable",
+     20
+    ],
+    [
+     "salt",
+     15
+    ],
+    [
+     "spice_cardamom",
+     3
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "spice_turmeric",
+     2
+    ],
+    [
+     "spice_pepper",
+     2
+    ],
+    [
+     "spice_cloves",
+     1
+    ],
+    [
+     "spice_bay",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "mandi_lamb",
+   "name_ar": "مندي لحم",
+   "name_en": "Lamb Mandi",
+   "aliases_ar": [
+    "مندى لحم",
+    "حنيذ"
+   ],
+   "cuisine": "saudi",
+   "category": "rice_dishes",
+   "yield_g": 2400,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن متوسط",
+    "grams": 420
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     600
+    ],
+    [
+     "lamb_shoulder_raw",
+     1100
+    ],
+    [
+     "onion",
+     100
+    ],
+    [
+     "ghee",
+     30
+    ],
+    [
+     "salt",
+     15
+    ],
+    [
+     "spice_cardamom",
+     3
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "spice_turmeric",
+     2
+    ],
+    [
+     "spice_pepper",
+     2
+    ],
+    [
+     "spice_cloves",
+     1
+    ],
+    [
+     "spice_bay",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "madfoon_chicken",
+   "name_ar": "مضغوط دجاج",
+   "name_en": "Chicken Madghout",
+   "aliases_ar": [
+    "مضغوط"
+   ],
+   "cuisine": "saudi",
+   "category": "rice_dishes",
+   "yield_g": 2600,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن متوسط",
+    "grams": 430
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     600
+    ],
+    [
+     "chicken_whole_raw",
+     1100
+    ],
+    [
+     "onion",
+     200
+    ],
+    [
+     "tomato",
+     300
+    ],
+    [
+     "tomato_paste",
+     30
+    ],
+    [
+     "oil_vegetable",
+     60
+    ],
+    [
+     "pepper_green",
+     80
+    ],
+    [
+     "garlic",
+     15
+    ],
+    [
+     "salt",
+     15
+    ],
+    [
+     "spice_cardamom",
+     3
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "spice_pepper",
+     2
+    ],
+    [
+     "spice_turmeric",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "machboos_fish",
+   "name_ar": "مجبوس سمك",
+   "name_en": "Fish Machboos",
+   "aliases_ar": [
+    "مكبوس سمك",
+    "كبسة سمك"
+   ],
+   "cuisine": "gulf",
+   "category": "rice_dishes",
+   "yield_g": 2300,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن متوسط",
+    "grams": 380
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     600
+    ],
+    [
+     "fish_grouper_raw",
+     900
+    ],
+    [
+     "onion",
+     200
+    ],
+    [
+     "tomato",
+     200
+    ],
+    [
+     "oil_vegetable",
+     60
+    ],
+    [
+     "coriander_fresh",
+     20
+    ],
+    [
+     "garlic",
+     15
+    ],
+    [
+     "lime_juice",
+     20
+    ],
+    [
+     "salt",
+     15
+    ],
+    [
+     "spice_turmeric",
+     3
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "spice_cardamom",
+     2
+    ],
+    [
+     "spice_pepper",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "machboos_shrimp",
+   "name_ar": "مجبوس روبيان",
+   "name_en": "Shrimp Machboos",
+   "aliases_ar": [
+    "كبسة روبيان",
+    "مكبوس ربيان"
+   ],
+   "cuisine": "gulf",
+   "category": "rice_dishes",
+   "yield_g": 2200,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن متوسط",
+    "grams": 370
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     600
+    ],
+    [
+     "shrimp_raw",
+     700
+    ],
+    [
+     "onion",
+     200
+    ],
+    [
+     "tomato",
+     250
+    ],
+    [
+     "tomato_paste",
+     20
+    ],
+    [
+     "oil_vegetable",
+     50
+    ],
+    [
+     "coriander_fresh",
+     20
+    ],
+    [
+     "garlic",
+     15
+    ],
+    [
+     "salt",
+     15
+    ],
+    [
+     "spice_turmeric",
+     3
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "spice_cardamom",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "biryani_chicken",
+   "name_ar": "برياني دجاج",
+   "name_en": "Chicken Biryani",
+   "aliases_ar": [
+    "برياني"
+   ],
+   "cuisine": "global",
+   "category": "rice_dishes",
+   "yield_g": 2600,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن متوسط",
+    "grams": 430
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     600
+    ],
+    [
+     "chicken_whole_raw",
+     1000
+    ],
+    [
+     "onion",
+     300
+    ],
+    [
+     "tomato",
+     200
+    ],
+    [
+     "yogurt_whole",
+     200
+    ],
+    [
+     "oil_vegetable",
+     80
+    ],
+    [
+     "ghee",
+     20
+    ],
+    [
+     "garlic",
+     20
+    ],
+    [
+     "mint",
+     15
+    ],
+    [
+     "coriander_fresh",
+     15
+    ],
+    [
+     "salt",
+     15
+    ],
+    [
+     "spice_turmeric",
+     3
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "spice_cardamom",
+     3
+    ],
+    [
+     "spice_cinnamon",
+     2
+    ],
+    [
+     "spice_cloves",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "rice_white_plain",
+   "name_ar": "رز أبيض سادة",
+   "name_en": "Plain White Rice",
+   "aliases_ar": [
+    "عيش أبيض",
+    "رز سادة"
+   ],
+   "cuisine": "saudi",
+   "category": "rice_dishes",
+   "yield_g": 1500,
+   "servings": 6,
+   "portion": {
+    "name_ar": "كوب",
+    "grams": 160
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     500
+    ],
+    [
+     "oil_vegetable",
+     20
+    ],
+    [
+     "salt",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "jareesh",
+   "name_ar": "جريش",
+   "name_en": "Jareesh (cracked wheat porridge)",
+   "aliases_ar": [
+    "جريش باللحم",
+    "جريش بالدجاج"
+   ],
+   "cuisine": "saudi",
+   "category": "grain_dishes",
+   "yield_g": 2200,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 350
+   },
+   "ingredients": [
+    [
+     "bulgur",
+     400
+    ],
+    [
+     "chicken_breast_skinless_raw",
+     400
+    ],
+    [
+     "milk_whole",
+     300
+    ],
+    [
+     "yogurt_whole",
+     200
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "ghee",
+     40
+    ],
+    [
+     "tomato",
+     100
+    ],
+    [
+     "salt",
+     12
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "spice_pepper",
+     2
+    ],
+    [
+     "spice_cardamom",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "qursan",
+   "name_ar": "مرقوق",
+   "name_en": "Margoog",
+   "aliases_ar": [
+    "مرقوق باللحم"
+   ],
+   "cuisine": "saudi",
+   "category": "stews",
+   "yield_g": 3000,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 480
+   },
+   "ingredients": [
+    [
+     "flour_whole",
+     400
+    ],
+    [
+     "lamb_shoulder_raw",
+     700
+    ],
+    [
+     "zucchini",
+     300
+    ],
+    [
+     "pumpkin",
+     300
+    ],
+    [
+     "eggplant",
+     250
+    ],
+    [
+     "carrot",
+     150
+    ],
+    [
+     "onion",
+     200
+    ],
+    [
+     "tomato",
+     300
+    ],
+    [
+     "tomato_paste",
+     40
+    ],
+    [
+     "oil_vegetable",
+     40
+    ],
+    [
+     "pepper_green",
+     80
+    ],
+    [
+     "salt",
+     15
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "spice_pepper",
+     2
+    ],
+    [
+     "spice_turmeric",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "qursan_flat",
+   "name_ar": "قرصان",
+   "name_en": "Qursan",
+   "aliases_ar": [
+    "قرصان باللحم"
+   ],
+   "cuisine": "saudi",
+   "category": "stews",
+   "yield_g": 2600,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 430
+   },
+   "ingredients": [
+    [
+     "flour_whole",
+     400
+    ],
+    [
+     "lamb_shoulder_raw",
+     600
+    ],
+    [
+     "zucchini",
+     300
+    ],
+    [
+     "eggplant",
+     250
+    ],
+    [
+     "onion",
+     200
+    ],
+    [
+     "tomato",
+     300
+    ],
+    [
+     "tomato_paste",
+     40
+    ],
+    [
+     "oil_vegetable",
+     40
+    ],
+    [
+     "salt",
+     15
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "spice_pepper",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "harees",
+   "name_ar": "هريس",
+   "name_en": "Harees",
+   "aliases_ar": [
+    "هريسة قمح",
+    "هريس باللحم"
+   ],
+   "cuisine": "gulf",
+   "category": "grain_dishes",
+   "yield_g": 2200,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 350
+   },
+   "ingredients": [
+    [
+     "wheat_whole",
+     450
+    ],
+    [
+     "lamb_shoulder_raw",
+     500
+    ],
+    [
+     "ghee",
+     60
+    ],
+    [
+     "salt",
+     10
+    ],
+    [
+     "spice_cinnamon",
+     2
+    ],
+    [
+     "spice_cardamom",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "saleeg",
+   "name_ar": "سليق",
+   "name_en": "Saleeg",
+   "aliases_ar": [
+    "سليق دجاج",
+    "سليق طائفي"
+   ],
+   "cuisine": "saudi",
+   "category": "rice_dishes",
+   "yield_g": 2800,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 460
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     500
+    ],
+    [
+     "chicken_whole_raw",
+     900
+    ],
+    [
+     "milk_whole",
+     700
+    ],
+    [
+     "ghee",
+     50
+    ],
+    [
+     "onion",
+     80
+    ],
+    [
+     "salt",
+     12
+    ],
+    [
+     "spice_cardamom",
+     3
+    ],
+    [
+     "spice_bay",
+     1
+    ],
+    [
+     "spice_pepper",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "maqluba",
+   "name_ar": "مقلوبة",
+   "name_en": "Maqluba",
+   "aliases_ar": [
+    "مقلوبه باذنجان",
+    "مقلوبة دجاج"
+   ],
+   "cuisine": "levant",
+   "category": "rice_dishes",
+   "yield_g": 2700,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 450
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     500
+    ],
+    [
+     "chicken_whole_raw",
+     800
+    ],
+    [
+     "eggplant",
+     500
+    ],
+    [
+     "cauliflower",
+     300
+    ],
+    [
+     "potato",
+     200
+    ],
+    [
+     "oil_vegetable",
+     150
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "almonds",
+     30
+    ],
+    [
+     "pine_nuts",
+     15
+    ],
+    [
+     "salt",
+     15
+    ],
+    [
+     "spice_turmeric",
+     2
+    ],
+    [
+     "spice_cumin",
+     2
+    ],
+    [
+     "spice_cinnamon",
+     2
+    ],
+    [
+     "spice_pepper",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "mutabbaq_meat",
+   "name_ar": "مطبق لحم",
+   "name_en": "Meat Mutabbaq",
+   "aliases_ar": [
+    "مطبق",
+    "مطبق باللحم"
+   ],
+   "cuisine": "saudi",
+   "category": "street_food",
+   "yield_g": 900,
+   "servings": 4,
+   "portion": {
+    "name_ar": "حبة",
+    "grams": 225
+   },
+   "ingredients": [
+    [
+     "flour_white",
+     250
+    ],
+    [
+     "beef_ground_85_raw",
+     250
+    ],
+    [
+     "egg_raw",
+     150
+    ],
+    [
+     "onion",
+     100
+    ],
+    [
+     "oil_vegetable",
+     80
+    ],
+    [
+     "salt",
+     6
+    ],
+    [
+     "spice_pepper",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "mutabbaq_sweet",
+   "name_ar": "مطبق حلو (موز وجبن)",
+   "name_en": "Sweet Mutabbaq",
+   "aliases_ar": [
+    "مطبق موز"
+   ],
+   "cuisine": "saudi",
+   "category": "desserts",
+   "yield_g": 800,
+   "servings": 4,
+   "portion": {
+    "name_ar": "حبة",
+    "grams": 200
+   },
+   "ingredients": [
+    [
+     "flour_white",
+     250
+    ],
+    [
+     "banana",
+     250
+    ],
+    [
+     "cheese_cream",
+     100
+    ],
+    [
+     "egg_raw",
+     50
+    ],
+    [
+     "oil_vegetable",
+     60
+    ],
+    [
+     "honey",
+     60
+    ],
+    [
+     "milk_condensed",
+     40
+    ]
+   ]
+  },
+  {
+   "id": "foul_medames",
+   "name_ar": "فول مدمس",
+   "name_en": "Foul Medames",
+   "aliases_ar": [
+    "فول",
+    "فول بالزيت"
+   ],
+   "cuisine": "levant",
+   "category": "breakfast",
+   "yield_g": 700,
+   "servings": 3,
+   "portion": {
+    "name_ar": "صحن صغير",
+    "grams": 230
+   },
+   "ingredients": [
+    [
+     "fava_canned",
+     500
+    ],
+    [
+     "oil_olive",
+     30
+    ],
+    [
+     "lemon_juice",
+     30
+    ],
+    [
+     "garlic",
+     10
+    ],
+    [
+     "tomato",
+     80
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "salt",
+     4
+    ],
+    [
+     "parsley",
+     15
+    ]
+   ]
+  },
+  {
+   "id": "foul_tahini",
+   "name_ar": "فول بالطحينة",
+   "name_en": "Foul with Tahini",
+   "aliases_ar": [
+    "فول بطحينة"
+   ],
+   "cuisine": "saudi",
+   "category": "breakfast",
+   "yield_g": 650,
+   "servings": 3,
+   "portion": {
+    "name_ar": "صحن صغير",
+    "grams": 215
+   },
+   "ingredients": [
+    [
+     "fava_canned",
+     500
+    ],
+    [
+     "tahini",
+     50
+    ],
+    [
+     "lemon_juice",
+     30
+    ],
+    [
+     "garlic",
+     10
+    ],
+    [
+     "oil_olive",
+     15
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "salt",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "tamees",
+   "name_ar": "تميس",
+   "name_en": "Tamees bread",
+   "aliases_ar": [
+    "خبز تميس",
+    "تميس افغاني"
+   ],
+   "cuisine": "saudi",
+   "category": "breads",
+   "yield_g": 900,
+   "servings": 4,
+   "portion": {
+    "name_ar": "رغيف",
+    "grams": 225
+   },
+   "ingredients": [
+    [
+     "flour_white",
+     500
+    ],
+    [
+     "yeast",
+     7
+    ],
+    [
+     "sugar",
+     10
+    ],
+    [
+     "salt",
+     8
+    ],
+    [
+     "oil_vegetable",
+     30
+    ],
+    [
+     "milk_powder",
+     20
+    ],
+    [
+     "sesame",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "hummus",
+   "name_ar": "حمص بالطحينة",
+   "name_en": "Hummus",
+   "aliases_ar": [
+    "حمص",
+    "متبل حمص"
+   ],
+   "cuisine": "levant",
+   "category": "appetizers",
+   "yield_g": 650,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن صغير",
+    "grams": 110
+   },
+   "ingredients": [
+    [
+     "chickpeas_canned",
+     450
+    ],
+    [
+     "tahini",
+     100
+    ],
+    [
+     "lemon_juice",
+     50
+    ],
+    [
+     "garlic",
+     10
+    ],
+    [
+     "oil_olive",
+     30
+    ],
+    [
+     "salt",
+     5
+    ],
+    [
+     "spice_cumin",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "mutabbal",
+   "name_ar": "متبل باذنجان",
+   "name_en": "Mutabbal / Baba Ghanoush",
+   "aliases_ar": [
+    "بابا غنوج",
+    "متبل"
+   ],
+   "cuisine": "levant",
+   "category": "appetizers",
+   "yield_g": 550,
+   "servings": 5,
+   "portion": {
+    "name_ar": "صحن صغير",
+    "grams": 110
+   },
+   "ingredients": [
+    [
+     "eggplant",
+     700
+    ],
+    [
+     "tahini",
+     60
+    ],
+    [
+     "yogurt_whole",
+     60
+    ],
+    [
+     "lemon_juice",
+     30
+    ],
+    [
+     "garlic",
+     8
+    ],
+    [
+     "oil_olive",
+     20
+    ],
+    [
+     "salt",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "falafel",
+   "name_ar": "فلافل",
+   "name_en": "Falafel",
+   "aliases_ar": [
+    "طعمية",
+    "فلافل مقلية"
+   ],
+   "cuisine": "levant",
+   "category": "street_food",
+   "yield_g": 750,
+   "servings": 25,
+   "portion": {
+    "name_ar": "حبة",
+    "grams": 30
+   },
+   "ingredients": [
+    [
+     "chickpeas_dry",
+     400
+    ],
+    [
+     "onion",
+     100
+    ],
+    [
+     "parsley",
+     40
+    ],
+    [
+     "coriander_fresh",
+     30
+    ],
+    [
+     "garlic",
+     15
+    ],
+    [
+     "spice_cumin",
+     5
+    ],
+    [
+     "spice_coriander",
+     4
+    ],
+    [
+     "baking_powder",
+     5
+    ],
+    [
+     "salt",
+     8
+    ],
+    [
+     "oil_vegetable",
+     120
+    ]
+   ]
+  },
+  {
+   "id": "tabbouleh",
+   "name_ar": "تبولة",
+   "name_en": "Tabbouleh",
+   "aliases_ar": [
+    "تبوله"
+   ],
+   "cuisine": "levant",
+   "category": "salads",
+   "yield_g": 700,
+   "servings": 5,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 140
+   },
+   "ingredients": [
+    [
+     "parsley",
+     300
+    ],
+    [
+     "bulgur",
+     50
+    ],
+    [
+     "tomato",
+     250
+    ],
+    [
+     "onion",
+     50
+    ],
+    [
+     "mint",
+     15
+    ],
+    [
+     "lemon_juice",
+     60
+    ],
+    [
+     "oil_olive",
+     50
+    ],
+    [
+     "salt",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "fattoush",
+   "name_ar": "فتوش",
+   "name_en": "Fattoush",
+   "aliases_ar": [
+    "فتوش بالخبز المحمص"
+   ],
+   "cuisine": "levant",
+   "category": "salads",
+   "yield_g": 800,
+   "servings": 5,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 160
+   },
+   "ingredients": [
+    [
+     "lettuce",
+     200
+    ],
+    [
+     "tomato",
+     200
+    ],
+    [
+     "cucumber",
+     200
+    ],
+    [
+     "pepper_green",
+     60
+    ],
+    [
+     "onion",
+     40
+    ],
+    [
+     "parsley",
+     30
+    ],
+    [
+     "mint",
+     10
+    ],
+    [
+     "bread_pita",
+     80
+    ],
+    [
+     "oil_olive",
+     50
+    ],
+    [
+     "lemon_juice",
+     40
+    ],
+    [
+     "molasses",
+     15
+    ],
+    [
+     "salt",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "salad_arabic",
+   "name_ar": "سلطة خضراء (عربية)",
+   "name_en": "Arabic Salad",
+   "aliases_ar": [
+    "سلطة",
+    "سلطه خضرا"
+   ],
+   "cuisine": "saudi",
+   "category": "salads",
+   "yield_g": 650,
+   "servings": 4,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 160
+   },
+   "ingredients": [
+    [
+     "tomato",
+     250
+    ],
+    [
+     "cucumber",
+     250
+    ],
+    [
+     "onion",
+     50
+    ],
+    [
+     "lettuce",
+     80
+    ],
+    [
+     "lemon_juice",
+     30
+    ],
+    [
+     "oil_olive",
+     20
+    ],
+    [
+     "salt",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "salad_tahini",
+   "name_ar": "سلطة طحينة",
+   "name_en": "Tahini Salad",
+   "aliases_ar": [
+    "طحينه بالخضار"
+   ],
+   "cuisine": "saudi",
+   "category": "salads",
+   "yield_g": 400,
+   "servings": 4,
+   "portion": {
+    "name_ar": "صحن صغير",
+    "grams": 100
+   },
+   "ingredients": [
+    [
+     "tahini",
+     100
+    ],
+    [
+     "lemon_juice",
+     50
+    ],
+    [
+     "tomato",
+     120
+    ],
+    [
+     "cucumber",
+     80
+    ],
+    [
+     "parsley",
+     20
+    ],
+    [
+     "garlic",
+     5
+    ],
+    [
+     "salt",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "lentil_soup",
+   "name_ar": "شوربة عدس",
+   "name_en": "Lentil Soup",
+   "aliases_ar": [
+    "شوربه عدس",
+    "عدس"
+   ],
+   "cuisine": "levant",
+   "category": "soups",
+   "yield_g": 2000,
+   "servings": 6,
+   "portion": {
+    "name_ar": "زبدية",
+    "grams": 300
+   },
+   "ingredients": [
+    [
+     "lentils_red",
+     300
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "carrot",
+     100
+    ],
+    [
+     "potato",
+     100
+    ],
+    [
+     "oil_olive",
+     30
+    ],
+    [
+     "butter",
+     15
+    ],
+    [
+     "spice_cumin",
+     4
+    ],
+    [
+     "spice_turmeric",
+     2
+    ],
+    [
+     "salt",
+     12
+    ],
+    [
+     "lemon_juice",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "oats_soup",
+   "name_ar": "شوربة شوفان بالدجاج",
+   "name_en": "Oat Soup with Chicken",
+   "aliases_ar": [
+    "شوربة حب",
+    "شوربه شوفان"
+   ],
+   "cuisine": "saudi",
+   "category": "soups",
+   "yield_g": 2200,
+   "servings": 6,
+   "portion": {
+    "name_ar": "زبدية",
+    "grams": 300
+   },
+   "ingredients": [
+    [
+     "oats",
+     150
+    ],
+    [
+     "chicken_breast_skinless_raw",
+     300
+    ],
+    [
+     "onion",
+     100
+    ],
+    [
+     "tomato",
+     150
+    ],
+    [
+     "tomato_paste",
+     20
+    ],
+    [
+     "oil_vegetable",
+     20
+    ],
+    [
+     "coriander_fresh",
+     15
+    ],
+    [
+     "salt",
+     12
+    ],
+    [
+     "spice_pepper",
+     2
+    ],
+    [
+     "spice_cardamom",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "harira",
+   "name_ar": "حريرة",
+   "name_en": "Harira",
+   "aliases_ar": [
+    "حريره مغربية"
+   ],
+   "cuisine": "maghreb",
+   "category": "soups",
+   "yield_g": 2400,
+   "servings": 6,
+   "portion": {
+    "name_ar": "زبدية",
+    "grams": 320
+   },
+   "ingredients": [
+    [
+     "lamb_shoulder_raw",
+     250
+    ],
+    [
+     "lentils_brown",
+     100
+    ],
+    [
+     "chickpeas_canned",
+     200
+    ],
+    [
+     "tomato",
+     400
+    ],
+    [
+     "tomato_paste",
+     30
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "flour_white",
+     40
+    ],
+    [
+     "pasta_dry",
+     40
+    ],
+    [
+     "parsley",
+     30
+    ],
+    [
+     "coriander_fresh",
+     30
+    ],
+    [
+     "oil_olive",
+     30
+    ],
+    [
+     "salt",
+     12
+    ],
+    [
+     "spice_ginger",
+     2
+    ],
+    [
+     "spice_turmeric",
+     2
+    ],
+    [
+     "spice_pepper",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "molokhia",
+   "name_ar": "ملوخية بالدجاج",
+   "name_en": "Molokhia with Chicken",
+   "aliases_ar": [
+    "ملوخيه"
+   ],
+   "cuisine": "egyptian",
+   "category": "stews",
+   "yield_g": 2000,
+   "servings": 6,
+   "portion": {
+    "name_ar": "زبدية",
+    "grams": 300
+   },
+   "ingredients": [
+    [
+     "spinach",
+     600
+    ],
+    [
+     "chicken_whole_raw",
+     600
+    ],
+    [
+     "garlic",
+     30
+    ],
+    [
+     "ghee",
+     30
+    ],
+    [
+     "coriander_fresh",
+     20
+    ],
+    [
+     "salt",
+     12
+    ],
+    [
+     "spice_coriander",
+     3
+    ]
+   ],
+   "notes": "Spinach used as proxy for jute leaves (not in USDA SR)."
+  },
+  {
+   "id": "bamia_lamb",
+   "name_ar": "بامية باللحم",
+   "name_en": "Okra Stew with Lamb",
+   "aliases_ar": [
+    "مرق بامية",
+    "بامية"
+   ],
+   "cuisine": "gulf",
+   "category": "stews",
+   "yield_g": 2000,
+   "servings": 6,
+   "portion": {
+    "name_ar": "زبدية",
+    "grams": 300
+   },
+   "ingredients": [
+    [
+     "okra",
+     600
+    ],
+    [
+     "lamb_shoulder_raw",
+     500
+    ],
+    [
+     "tomato",
+     400
+    ],
+    [
+     "tomato_paste",
+     40
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "garlic",
+     20
+    ],
+    [
+     "oil_vegetable",
+     40
+    ],
+    [
+     "lemon_juice",
+     20
+    ],
+    [
+     "salt",
+     12
+    ],
+    [
+     "spice_coriander",
+     3
+    ],
+    [
+     "spice_pepper",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "fasolia_lamb",
+   "name_ar": "فاصوليا خضراء باللحم",
+   "name_en": "Green Bean Stew",
+   "aliases_ar": [
+    "مرق فاصوليا"
+   ],
+   "cuisine": "levant",
+   "category": "stews",
+   "yield_g": 2000,
+   "servings": 6,
+   "portion": {
+    "name_ar": "زبدية",
+    "grams": 300
+   },
+   "ingredients": [
+    [
+     "lamb_shoulder_raw",
+     450
+    ],
+    [
+     "tomato",
+     400
+    ],
+    [
+     "tomato_paste",
+     40
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "garlic",
+     20
+    ],
+    [
+     "oil_vegetable",
+     40
+    ],
+    [
+     "salt",
+     12
+    ],
+    [
+     "spice_pepper",
+     2
+    ],
+    [
+     "green_beans",
+     600
+    ]
+   ]
+  },
+  {
+   "id": "saloona_chicken",
+   "name_ar": "صالونة دجاج",
+   "name_en": "Chicken Saloona",
+   "aliases_ar": [
+    "مرق دجاج بالخضار",
+    "صالونه"
+   ],
+   "cuisine": "gulf",
+   "category": "stews",
+   "yield_g": 2400,
+   "servings": 6,
+   "portion": {
+    "name_ar": "زبدية",
+    "grams": 350
+   },
+   "ingredients": [
+    [
+     "chicken_whole_raw",
+     800
+    ],
+    [
+     "potato",
+     300
+    ],
+    [
+     "carrot",
+     150
+    ],
+    [
+     "zucchini",
+     200
+    ],
+    [
+     "tomato",
+     400
+    ],
+    [
+     "tomato_paste",
+     40
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "garlic",
+     15
+    ],
+    [
+     "oil_vegetable",
+     40
+    ],
+    [
+     "salt",
+     12
+    ],
+    [
+     "spice_turmeric",
+     3
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "spice_coriander",
+     3
+    ],
+    [
+     "spice_pepper",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "thareed",
+   "name_ar": "ثريد",
+   "name_en": "Thareed",
+   "aliases_ar": [
+    "ثريد باللحم"
+   ],
+   "cuisine": "gulf",
+   "category": "stews",
+   "yield_g": 2600,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 430
+   },
+   "ingredients": [
+    [
+     "lamb_shoulder_raw",
+     700
+    ],
+    [
+     "tortilla_flour",
+     300
+    ],
+    [
+     "potato",
+     300
+    ],
+    [
+     "zucchini",
+     250
+    ],
+    [
+     "pumpkin",
+     250
+    ],
+    [
+     "tomato",
+     300
+    ],
+    [
+     "tomato_paste",
+     30
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "oil_vegetable",
+     30
+    ],
+    [
+     "salt",
+     12
+    ],
+    [
+     "spice_turmeric",
+     2
+    ],
+    [
+     "spice_cumin",
+     2
+    ],
+    [
+     "spice_pepper",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "shakshuka",
+   "name_ar": "شكشوكة",
+   "name_en": "Shakshuka",
+   "aliases_ar": [
+    "شكشوكه",
+    "بيض بالطماطم"
+   ],
+   "cuisine": "maghreb",
+   "category": "breakfast",
+   "yield_g": 750,
+   "servings": 3,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 250
+   },
+   "ingredients": [
+    [
+     "egg_raw",
+     250
+    ],
+    [
+     "tomato",
+     400
+    ],
+    [
+     "onion",
+     80
+    ],
+    [
+     "pepper_green",
+     80
+    ],
+    [
+     "oil_olive",
+     25
+    ],
+    [
+     "garlic",
+     8
+    ],
+    [
+     "salt",
+     4
+    ],
+    [
+     "spice_cumin",
+     2
+    ],
+    [
+     "spice_paprika",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "omelette",
+   "name_ar": "أومليت بالخضار",
+   "name_en": "Vegetable Omelette",
+   "aliases_ar": [
+    "عجة",
+    "اومليت"
+   ],
+   "cuisine": "global",
+   "category": "breakfast",
+   "yield_g": 230,
+   "servings": 1,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 230
+   },
+   "ingredients": [
+    [
+     "egg_raw",
+     150
+    ],
+    [
+     "onion",
+     30
+    ],
+    [
+     "tomato",
+     40
+    ],
+    [
+     "pepper_green",
+     20
+    ],
+    [
+     "oil_vegetable",
+     8
+    ],
+    [
+     "salt",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "balaleet",
+   "name_ar": "بلاليط",
+   "name_en": "Balaleet",
+   "aliases_ar": [
+    "بلاليط بالبيض"
+   ],
+   "cuisine": "gulf",
+   "category": "breakfast",
+   "yield_g": 900,
+   "servings": 4,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 225
+   },
+   "ingredients": [
+    [
+     "pasta_dry",
+     250
+    ],
+    [
+     "sugar",
+     80
+    ],
+    [
+     "ghee",
+     30
+    ],
+    [
+     "egg_raw",
+     150
+    ],
+    [
+     "spice_cardamom",
+     2
+    ],
+    [
+     "spice_saffron",
+     0.2
+    ]
+   ]
+  },
+  {
+   "id": "shawarma_chicken",
+   "name_ar": "شاورما دجاج (ساندويتش)",
+   "name_en": "Chicken Shawarma Wrap",
+   "aliases_ar": [
+    "شاورما",
+    "شاورمه دجاج"
+   ],
+   "cuisine": "levant",
+   "category": "street_food",
+   "yield_g": 260,
+   "servings": 1,
+   "portion": {
+    "name_ar": "ساندويتش",
+    "grams": 260
+   },
+   "ingredients": [
+    [
+     "chicken_thigh_raw",
+     160
+    ],
+    [
+     "bread_pita",
+     70
+    ],
+    [
+     "mayonnaise",
+     15
+    ],
+    [
+     "garlic",
+     5
+    ],
+    [
+     "pickles",
+     20
+    ],
+    [
+     "potato",
+     30
+    ],
+    [
+     "oil_vegetable",
+     10
+    ],
+    [
+     "salt",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "shawarma_meat",
+   "name_ar": "شاورما لحم (ساندويتش)",
+   "name_en": "Beef Shawarma Wrap",
+   "aliases_ar": [
+    "شاورما لحم"
+   ],
+   "cuisine": "levant",
+   "category": "street_food",
+   "yield_g": 250,
+   "servings": 1,
+   "portion": {
+    "name_ar": "ساندويتش",
+    "grams": 250
+   },
+   "ingredients": [
+    [
+     "beef_chuck_raw",
+     150
+    ],
+    [
+     "bread_pita",
+     70
+    ],
+    [
+     "tahini",
+     15
+    ],
+    [
+     "tomato",
+     30
+    ],
+    [
+     "onion",
+     20
+    ],
+    [
+     "pickles",
+     20
+    ],
+    [
+     "oil_vegetable",
+     8
+    ],
+    [
+     "salt",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "kofta_grilled",
+   "name_ar": "كفتة مشوية",
+   "name_en": "Grilled Kofta",
+   "aliases_ar": [
+    "كباب",
+    "كفته"
+   ],
+   "cuisine": "levant",
+   "category": "grills",
+   "yield_g": 700,
+   "servings": 5,
+   "portion": {
+    "name_ar": "سيخ",
+    "grams": 140
+   },
+   "ingredients": [
+    [
+     "lamb_ground_raw",
+     450
+    ],
+    [
+     "beef_ground_85_raw",
+     300
+    ],
+    [
+     "onion",
+     100
+    ],
+    [
+     "parsley",
+     30
+    ],
+    [
+     "salt",
+     8
+    ],
+    [
+     "spice_pepper",
+     2
+    ],
+    [
+     "spice_cumin",
+     2
+    ],
+    [
+     "spice_cinnamon",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "shish_tawook",
+   "name_ar": "شيش طاووق",
+   "name_en": "Shish Tawook",
+   "aliases_ar": [
+    "تكا دجاج",
+    "شيش طاوق"
+   ],
+   "cuisine": "levant",
+   "category": "grills",
+   "yield_g": 750,
+   "servings": 4,
+   "portion": {
+    "name_ar": "سيخ",
+    "grams": 185
+   },
+   "ingredients": [
+    [
+     "chicken_breast_skinless_raw",
+     800
+    ],
+    [
+     "yogurt_whole",
+     100
+    ],
+    [
+     "oil_olive",
+     30
+    ],
+    [
+     "lemon_juice",
+     30
+    ],
+    [
+     "garlic",
+     15
+    ],
+    [
+     "tomato_paste",
+     15
+    ],
+    [
+     "salt",
+     8
+    ],
+    [
+     "spice_paprika",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "grilled_chicken_half",
+   "name_ar": "دجاج مشوي (نص حبة)",
+   "name_en": "Grilled Half Chicken",
+   "aliases_ar": [
+    "دجاج شواية",
+    "فحم"
+   ],
+   "cuisine": "saudi",
+   "category": "grills",
+   "yield_g": 270,
+   "servings": 1,
+   "portion": {
+    "name_ar": "نص دجاجة (الجزء المأكول)",
+    "grams": 270
+   },
+   "ingredients": [
+    [
+     "chicken_whole_raw",
+     380
+    ],
+    [
+     "oil_vegetable",
+     8
+    ],
+    [
+     "lemon_juice",
+     10
+    ],
+    [
+     "garlic",
+     5
+    ],
+    [
+     "salt",
+     4
+    ],
+    [
+     "spice_paprika",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "broasted_chicken",
+   "name_ar": "بروستد دجاج (4 قطع)",
+   "name_en": "Broasted Chicken (4 pcs)",
+   "aliases_ar": [
+    "بروست",
+    "دجاج مقلي"
+   ],
+   "cuisine": "saudi",
+   "category": "fast_food",
+   "yield_g": 320,
+   "servings": 1,
+   "portion": {
+    "name_ar": "وجبة 4 قطع (بدون عظم)",
+    "grams": 320
+   },
+   "ingredients": [
+    [
+     "chicken_whole_raw",
+     330
+    ],
+    [
+     "flour_white",
+     35
+    ],
+    [
+     "egg_raw",
+     20
+    ],
+    [
+     "oil_vegetable",
+     40
+    ],
+    [
+     "salt",
+     5
+    ],
+    [
+     "spice_paprika",
+     3
+    ],
+    [
+     "spice_pepper",
+     2
+    ]
+   ],
+   "notes": "Edible weight only (bones excluded). Oil uptake estimated."
+  },
+  {
+   "id": "grilled_fish",
+   "name_ar": "سمك مشوي",
+   "name_en": "Grilled Fish",
+   "aliases_ar": [
+    "سمك شواية",
+    "هامور مشوي"
+   ],
+   "cuisine": "gulf",
+   "category": "grills",
+   "yield_g": 750,
+   "servings": 4,
+   "portion": {
+    "name_ar": "قطعة",
+    "grams": 185
+   },
+   "ingredients": [
+    [
+     "fish_grouper_raw",
+     1000
+    ],
+    [
+     "oil_olive",
+     20
+    ],
+    [
+     "lemon_juice",
+     30
+    ],
+    [
+     "garlic",
+     10
+    ],
+    [
+     "salt",
+     8
+    ],
+    [
+     "spice_cumin",
+     2
+    ],
+    [
+     "spice_turmeric",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "fried_fish",
+   "name_ar": "سمك مقلي",
+   "name_en": "Fried Fish",
+   "aliases_ar": [
+    "سمك قلي"
+   ],
+   "cuisine": "gulf",
+   "category": "seafood",
+   "yield_g": 800,
+   "servings": 4,
+   "portion": {
+    "name_ar": "قطعة",
+    "grams": 200
+   },
+   "ingredients": [
+    [
+     "fish_kingfish_raw",
+     900
+    ],
+    [
+     "flour_white",
+     50
+    ],
+    [
+     "oil_vegetable",
+     80
+    ],
+    [
+     "salt",
+     8
+    ],
+    [
+     "spice_turmeric",
+     2
+    ],
+    [
+     "spice_cumin",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "sayadiyah",
+   "name_ar": "صيادية سمك",
+   "name_en": "Sayadieh",
+   "aliases_ar": [
+    "صياديه"
+   ],
+   "cuisine": "levant",
+   "category": "rice_dishes",
+   "yield_g": 2300,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 380
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     500
+    ],
+    [
+     "fish_seabass_raw",
+     900
+    ],
+    [
+     "onion",
+     400
+    ],
+    [
+     "oil_vegetable",
+     100
+    ],
+    [
+     "almonds",
+     20
+    ],
+    [
+     "pine_nuts",
+     15
+    ],
+    [
+     "salt",
+     14
+    ],
+    [
+     "spice_cumin",
+     3
+    ],
+    [
+     "spice_cinnamon",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "mansaf",
+   "name_ar": "منسف",
+   "name_en": "Mansaf",
+   "aliases_ar": [
+    "منسف أردني"
+   ],
+   "cuisine": "levant",
+   "category": "rice_dishes",
+   "yield_g": 3000,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 500
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     600
+    ],
+    [
+     "lamb_shoulder_raw",
+     1100
+    ],
+    [
+     "yogurt_whole",
+     700
+    ],
+    [
+     "ghee",
+     60
+    ],
+    [
+     "bread_pita",
+     100
+    ],
+    [
+     "almonds",
+     30
+    ],
+    [
+     "pine_nuts",
+     20
+    ],
+    [
+     "salt",
+     12
+    ],
+    [
+     "spice_turmeric",
+     2
+    ]
+   ],
+   "notes": "Jameed approximated with whole-milk yogurt."
+  },
+  {
+   "id": "koshari",
+   "name_ar": "كشري",
+   "name_en": "Koshari",
+   "aliases_ar": [
+    "كشرى مصري"
+   ],
+   "cuisine": "egyptian",
+   "category": "rice_dishes",
+   "yield_g": 2400,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 400
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     300
+    ],
+    [
+     "lentils_brown",
+     200
+    ],
+    [
+     "pasta_dry",
+     250
+    ],
+    [
+     "chickpeas_canned",
+     200
+    ],
+    [
+     "onion",
+     300
+    ],
+    [
+     "oil_vegetable",
+     100
+    ],
+    [
+     "tomato",
+     400
+    ],
+    [
+     "tomato_paste",
+     30
+    ],
+    [
+     "vinegar",
+     30
+    ],
+    [
+     "garlic",
+     15
+    ],
+    [
+     "salt",
+     14
+    ],
+    [
+     "spice_cumin",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "couscous_veg",
+   "name_ar": "كسكس بالخضار واللحم",
+   "name_en": "Couscous with Lamb & Vegetables",
+   "aliases_ar": [
+    "كسكسي",
+    "كسكسو"
+   ],
+   "cuisine": "maghreb",
+   "category": "grain_dishes",
+   "yield_g": 2800,
+   "servings": 6,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 460
+   },
+   "ingredients": [
+    [
+     "semolina",
+     500
+    ],
+    [
+     "lamb_shoulder_raw",
+     600
+    ],
+    [
+     "carrot",
+     200
+    ],
+    [
+     "zucchini",
+     250
+    ],
+    [
+     "pumpkin",
+     250
+    ],
+    [
+     "chickpeas_canned",
+     150
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "tomato",
+     200
+    ],
+    [
+     "oil_olive",
+     40
+    ],
+    [
+     "butter",
+     20
+    ],
+    [
+     "salt",
+     12
+    ],
+    [
+     "spice_turmeric",
+     2
+    ],
+    [
+     "spice_ginger",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "warak_enab",
+   "name_ar": "ورق عنب (يالنجي)",
+   "name_en": "Stuffed Grape Leaves",
+   "aliases_ar": [
+    "ورق عنب",
+    "دوالي",
+    "محشي ورق عنب"
+   ],
+   "cuisine": "levant",
+   "category": "appetizers",
+   "yield_g": 1100,
+   "servings": 40,
+   "portion": {
+    "name_ar": "حبة",
+    "grams": 27
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     250
+    ],
+    [
+     "tomato",
+     250
+    ],
+    [
+     "parsley",
+     80
+    ],
+    [
+     "onion",
+     100
+    ],
+    [
+     "oil_olive",
+     100
+    ],
+    [
+     "lemon_juice",
+     80
+    ],
+    [
+     "mint",
+     10
+    ],
+    [
+     "salt",
+     8
+    ],
+    [
+     "spinach",
+     150
+    ]
+   ],
+   "notes": "Grape leaves approximated with spinach."
+  },
+  {
+   "id": "mahshi_zucchini",
+   "name_ar": "كوسا محشي",
+   "name_en": "Stuffed Zucchini",
+   "aliases_ar": [
+    "محشي كوسا"
+   ],
+   "cuisine": "levant",
+   "category": "stews",
+   "yield_g": 2200,
+   "servings": 6,
+   "portion": {
+    "name_ar": "4 حبات مع المرق",
+    "grams": 360
+   },
+   "ingredients": [
+    [
+     "zucchini",
+     1000
+    ],
+    [
+     "rice_white_raw",
+     200
+    ],
+    [
+     "beef_ground_85_raw",
+     300
+    ],
+    [
+     "tomato",
+     300
+    ],
+    [
+     "tomato_paste",
+     40
+    ],
+    [
+     "oil_vegetable",
+     20
+    ],
+    [
+     "salt",
+     12
+    ],
+    [
+     "spice_pepper",
+     2
+    ],
+    [
+     "spice_cinnamon",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "kibbeh_fried",
+   "name_ar": "كبة مقلية",
+   "name_en": "Fried Kibbeh",
+   "aliases_ar": [
+    "كبه",
+    "كبيبات"
+   ],
+   "cuisine": "levant",
+   "category": "appetizers",
+   "yield_g": 1000,
+   "servings": 20,
+   "portion": {
+    "name_ar": "حبة",
+    "grams": 50
+   },
+   "ingredients": [
+    [
+     "bulgur",
+     300
+    ],
+    [
+     "beef_ground_85_raw",
+     450
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "pine_nuts",
+     30
+    ],
+    [
+     "oil_vegetable",
+     120
+    ],
+    [
+     "salt",
+     10
+    ],
+    [
+     "spice_cinnamon",
+     2
+    ],
+    [
+     "spice_pepper",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "sambusa_meat",
+   "name_ar": "سمبوسة لحم",
+   "name_en": "Meat Sambousek",
+   "aliases_ar": [
+    "سمبوسه",
+    "سمبوسك"
+   ],
+   "cuisine": "saudi",
+   "category": "appetizers",
+   "yield_g": 750,
+   "servings": 20,
+   "portion": {
+    "name_ar": "حبة",
+    "grams": 38
+   },
+   "ingredients": [
+    [
+     "phyllo",
+     250
+    ],
+    [
+     "beef_ground_85_raw",
+     300
+    ],
+    [
+     "onion",
+     100
+    ],
+    [
+     "parsley",
+     20
+    ],
+    [
+     "oil_vegetable",
+     90
+    ],
+    [
+     "salt",
+     6
+    ],
+    [
+     "spice_pepper",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "sambusa_cheese",
+   "name_ar": "سمبوسة جبن",
+   "name_en": "Cheese Sambousek",
+   "aliases_ar": [
+    "سمبوسه جبنة"
+   ],
+   "cuisine": "saudi",
+   "category": "appetizers",
+   "yield_g": 650,
+   "servings": 20,
+   "portion": {
+    "name_ar": "حبة",
+    "grams": 33
+   },
+   "ingredients": [
+    [
+     "phyllo",
+     250
+    ],
+    [
+     "cheese_feta",
+     150
+    ],
+    [
+     "cheese_mozzarella",
+     100
+    ],
+    [
+     "parsley",
+     20
+    ],
+    [
+     "oil_vegetable",
+     80
+    ]
+   ]
+  },
+  {
+   "id": "luqaimat",
+   "name_ar": "لقيمات",
+   "name_en": "Luqaimat",
+   "aliases_ar": [
+    "لقيمات بالدبس",
+    "عوامة"
+   ],
+   "cuisine": "gulf",
+   "category": "desserts",
+   "yield_g": 800,
+   "servings": 40,
+   "portion": {
+    "name_ar": "حبة",
+    "grams": 20
+   },
+   "ingredients": [
+    [
+     "flour_white",
+     300
+    ],
+    [
+     "yeast",
+     7
+    ],
+    [
+     "sugar",
+     20
+    ],
+    [
+     "cornstarch",
+     30
+    ],
+    [
+     "oil_vegetable",
+     120
+    ],
+    [
+     "molasses",
+     150
+    ],
+    [
+     "sesame",
+     10
+    ],
+    [
+     "spice_cardamom",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "kunafa",
+   "name_ar": "كنافة بالجبن",
+   "name_en": "Cheese Kunafa",
+   "aliases_ar": [
+    "كنافه",
+    "كنافة نابلسية"
+   ],
+   "cuisine": "levant",
+   "category": "desserts",
+   "yield_g": 1300,
+   "servings": 10,
+   "portion": {
+    "name_ar": "قطعة",
+    "grams": 130
+   },
+   "ingredients": [
+    [
+     "phyllo",
+     400
+    ],
+    [
+     "ghee",
+     150
+    ],
+    [
+     "cheese_mozzarella",
+     350
+    ],
+    [
+     "sugar",
+     250
+    ],
+    [
+     "pistachio",
+     30
+    ],
+    [
+     "lemon_juice",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "basbousa",
+   "name_ar": "بسبوسة",
+   "name_en": "Basbousa",
+   "aliases_ar": [
+    "هريسة حلى",
+    "بسبوسه"
+   ],
+   "cuisine": "egyptian",
+   "category": "desserts",
+   "yield_g": 1400,
+   "servings": 16,
+   "portion": {
+    "name_ar": "قطعة",
+    "grams": 85
+   },
+   "ingredients": [
+    [
+     "semolina",
+     400
+    ],
+    [
+     "sugar",
+     400
+    ],
+    [
+     "yogurt_whole",
+     200
+    ],
+    [
+     "butter",
+     120
+    ],
+    [
+     "coconut_desiccated",
+     60
+    ],
+    [
+     "baking_powder",
+     8
+    ],
+    [
+     "almonds",
+     30
+    ]
+   ]
+  },
+  {
+   "id": "umm_ali",
+   "name_ar": "أم علي",
+   "name_en": "Umm Ali",
+   "aliases_ar": [
+    "ام علي"
+   ],
+   "cuisine": "egyptian",
+   "category": "desserts",
+   "yield_g": 1500,
+   "servings": 8,
+   "portion": {
+    "name_ar": "زبدية",
+    "grams": 185
+   },
+   "ingredients": [
+    [
+     "puff_pastry",
+     300
+    ],
+    [
+     "milk_whole",
+     800
+    ],
+    [
+     "cream_heavy",
+     150
+    ],
+    [
+     "sugar",
+     120
+    ],
+    [
+     "raisins",
+     40
+    ],
+    [
+     "almonds",
+     40
+    ],
+    [
+     "pistachio",
+     20
+    ],
+    [
+     "coconut_desiccated",
+     30
+    ]
+   ]
+  },
+  {
+   "id": "muhallabia",
+   "name_ar": "مهلبية",
+   "name_en": "Muhallabia",
+   "aliases_ar": [
+    "مهلبيه",
+    "محلبية"
+   ],
+   "cuisine": "levant",
+   "category": "desserts",
+   "yield_g": 1100,
+   "servings": 6,
+   "portion": {
+    "name_ar": "كوب",
+    "grams": 180
+   },
+   "ingredients": [
+    [
+     "milk_whole",
+     900
+    ],
+    [
+     "sugar",
+     120
+    ],
+    [
+     "cornstarch",
+     70
+    ],
+    [
+     "pistachio",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "saffron_rice_pudding",
+   "name_ar": "مضروبة/رز بحليب",
+   "name_en": "Rice Pudding",
+   "aliases_ar": [
+    "رز بحليب",
+    "رز باللبن"
+   ],
+   "cuisine": "global",
+   "category": "desserts",
+   "yield_g": 1300,
+   "servings": 6,
+   "portion": {
+    "name_ar": "كوب",
+    "grams": 210
+   },
+   "ingredients": [
+    [
+     "rice_white_raw",
+     150
+    ],
+    [
+     "milk_whole",
+     1000
+    ],
+    [
+     "sugar",
+     120
+    ],
+    [
+     "spice_cardamom",
+     2
+    ],
+    [
+     "spice_saffron",
+     0.2
+    ]
+   ]
+  },
+  {
+   "id": "saudi_coffee",
+   "name_ar": "قهوة سعودية (فنجال)",
+   "name_en": "Saudi Coffee (1 finjan)",
+   "aliases_ar": [
+    "قهوة عربية",
+    "قهوه"
+   ],
+   "cuisine": "saudi",
+   "category": "beverages",
+   "yield_g": 50,
+   "servings": 1,
+   "portion": {
+    "name_ar": "فنجال",
+    "grams": 50
+   },
+   "ingredients": [
+    [
+     "coffee_brewed",
+     50
+    ],
+    [
+     "spice_cardamom",
+     0.5
+    ]
+   ],
+   "notes": "Light roast arabic coffee approximated with brewed coffee."
+  },
+  {
+   "id": "karak_tea",
+   "name_ar": "شاي كرك",
+   "name_en": "Karak Tea",
+   "aliases_ar": [
+    "كرك",
+    "شاهي حليب"
+   ],
+   "cuisine": "gulf",
+   "category": "beverages",
+   "yield_g": 200,
+   "servings": 1,
+   "portion": {
+    "name_ar": "كوب",
+    "grams": 200
+   },
+   "ingredients": [
+    [
+     "tea_brewed",
+     140
+    ],
+    [
+     "milk_evaporated",
+     50
+    ],
+    [
+     "sugar",
+     15
+    ],
+    [
+     "spice_cardamom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "laban_drink",
+   "name_ar": "لبن (رايب)",
+   "name_en": "Laban (drinking yogurt)",
+   "aliases_ar": [
+    "لبن",
+    "لبن رائب",
+    "شنينة"
+   ],
+   "cuisine": "saudi",
+   "category": "beverages",
+   "yield_g": 250,
+   "servings": 1,
+   "portion": {
+    "name_ar": "كوب",
+    "grams": 250
+   },
+   "ingredients": [
+    [
+     "yogurt_lowfat",
+     170
+    ],
+    [
+     "salt",
+     1
+    ]
+   ],
+   "notes": "Laban = yogurt diluted with water; water contributes weight only (yield_g)."
+  },
+  {
+   "id": "vimto_drink",
+   "name_ar": "شراب فيمتو (مخفف)",
+   "name_en": "Diluted fruit cordial",
+   "aliases_ar": [
+    "فيمتو"
+   ],
+   "cuisine": "saudi",
+   "category": "beverages",
+   "yield_g": 250,
+   "servings": 1,
+   "portion": {
+    "name_ar": "كوب",
+    "grams": 250
+   },
+   "ingredients": [
+    [
+     "sugar",
+     25
+    ]
+   ],
+   "notes": "Generic cordial estimate (sugar only). Replace with label data."
+  },
+  {
+   "id": "dates_with_ghee",
+   "name_ar": "تمر بالسمن (حنيني)",
+   "name_en": "Hanini (dates with ghee and bread)",
+   "aliases_ar": [
+    "حنيني",
+    "معصوب تمر"
+   ],
+   "cuisine": "saudi",
+   "category": "desserts",
+   "yield_g": 600,
+   "servings": 4,
+   "portion": {
+    "name_ar": "صحن صغير",
+    "grams": 150
+   },
+   "ingredients": [
+    [
+     "dates_deglet",
+     300
+    ],
+    [
+     "flour_whole",
+     150
+    ],
+    [
+     "ghee",
+     60
+    ],
+    [
+     "spice_cardamom",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "masoub",
+   "name_ar": "معصوب",
+   "name_en": "Masoub",
+   "aliases_ar": [
+    "معصوب موز"
+   ],
+   "cuisine": "saudi",
+   "category": "breakfast",
+   "yield_g": 650,
+   "servings": 2,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 325
+   },
+   "ingredients": [
+    [
+     "bread_naan",
+     200
+    ],
+    [
+     "banana",
+     250
+    ],
+    [
+     "ghee",
+     30
+    ],
+    [
+     "honey",
+     40
+    ],
+    [
+     "cream_heavy",
+     50
+    ],
+    [
+     "cheese_cheddar",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "fatayer_zaatar",
+   "name_ar": "فطيرة زعتر",
+   "name_en": "Zaatar Manakish",
+   "aliases_ar": [
+    "مناقيش زعتر",
+    "فطاير زعتر"
+   ],
+   "cuisine": "levant",
+   "category": "breads",
+   "yield_g": 600,
+   "servings": 4,
+   "portion": {
+    "name_ar": "حبة",
+    "grams": 150
+   },
+   "ingredients": [
+    [
+     "flour_white",
+     300
+    ],
+    [
+     "yeast",
+     5
+    ],
+    [
+     "oil_olive",
+     60
+    ],
+    [
+     "sesame",
+     15
+    ],
+    [
+     "spice_coriander",
+     10
+    ],
+    [
+     "salt",
+     6
+    ],
+    [
+     "sugar",
+     5
+    ]
+   ],
+   "notes": "Zaatar herb approximated with dried coriander + sesame."
+  },
+  {
+   "id": "fatayer_cheese",
+   "name_ar": "فطيرة جبن",
+   "name_en": "Cheese Fatayer",
+   "aliases_ar": [
+    "مناقيش جبنة",
+    "فطاير جبن"
+   ],
+   "cuisine": "levant",
+   "category": "breads",
+   "yield_g": 650,
+   "servings": 4,
+   "portion": {
+    "name_ar": "حبة",
+    "grams": 160
+   },
+   "ingredients": [
+    [
+     "flour_white",
+     300
+    ],
+    [
+     "yeast",
+     5
+    ],
+    [
+     "oil_vegetable",
+     30
+    ],
+    [
+     "cheese_mozzarella",
+     150
+    ],
+    [
+     "cheese_feta",
+     60
+    ],
+    [
+     "salt",
+     4
+    ],
+    [
+     "sugar",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "mugalgal",
+   "name_ar": "مقلقل لحم",
+   "name_en": "Mugalgal",
+   "aliases_ar": [
+    "مقلقل",
+    "معلاق"
+   ],
+   "cuisine": "saudi",
+   "category": "stews",
+   "yield_g": 800,
+   "servings": 4,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 200
+   },
+   "ingredients": [
+    [
+     "lamb_shoulder_raw",
+     700
+    ],
+    [
+     "onion",
+     150
+    ],
+    [
+     "tomato",
+     150
+    ],
+    [
+     "pepper_green",
+     60
+    ],
+    [
+     "oil_vegetable",
+     40
+    ],
+    [
+     "garlic",
+     10
+    ],
+    [
+     "salt",
+     8
+    ],
+    [
+     "spice_pepper",
+     2
+    ],
+    [
+     "spice_cumin",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "kebda",
+   "name_ar": "كبدة مقلية",
+   "name_en": "Fried Liver",
+   "aliases_ar": [
+    "كبده",
+    "كبدة غنم"
+   ],
+   "cuisine": "saudi",
+   "category": "breakfast",
+   "yield_g": 450,
+   "servings": 3,
+   "portion": {
+    "name_ar": "صحن صغير",
+    "grams": 150
+   },
+   "ingredients": [
+    [
+     "lamb_liver_raw",
+     500
+    ],
+    [
+     "onion",
+     100
+    ],
+    [
+     "pepper_chili",
+     20
+    ],
+    [
+     "oil_vegetable",
+     30
+    ],
+    [
+     "garlic",
+     10
+    ],
+    [
+     "lemon_juice",
+     10
+    ],
+    [
+     "salt",
+     5
+    ],
+    [
+     "spice_cumin",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "areekah",
+   "name_ar": "عريكة",
+   "name_en": "Areeka",
+   "aliases_ar": [
+    "عريكه",
+    "عصيدة بر"
+   ],
+   "cuisine": "saudi",
+   "category": "desserts",
+   "yield_g": 800,
+   "servings": 4,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 200
+   },
+   "ingredients": [
+    [
+     "flour_whole",
+     300
+    ],
+    [
+     "dates_deglet",
+     150
+    ],
+    [
+     "ghee",
+     60
+    ],
+    [
+     "honey",
+     60
+    ]
+   ]
+  },
+  {
+   "id": "aseeda",
+   "name_ar": "عصيدة",
+   "name_en": "Aseeda",
+   "aliases_ar": [
+    "عصيده"
+   ],
+   "cuisine": "saudi",
+   "category": "desserts",
+   "yield_g": 900,
+   "servings": 4,
+   "portion": {
+    "name_ar": "صحن",
+    "grams": 225
+   },
+   "ingredients": [
+    [
+     "flour_whole",
+     300
+    ],
+    [
+     "ghee",
+     60
+    ],
+    [
+     "dates_deglet",
+     150
+    ],
+    [
+     "spice_cardamom",
+     2
+    ]
+   ]
+  }
+ ]
+}
