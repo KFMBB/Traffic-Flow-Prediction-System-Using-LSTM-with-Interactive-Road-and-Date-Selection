@@ -59,3 +59,10 @@ Workout intensity analysis (heart rate),activity,could,StepsApp (Pro),no,
 Step leaderboards daily/weekly + shared challenges,social,should,StepsApp,no,merge with challenges
 Streaks + motivational nudges,engagement,should,StepsApp,no,
 Steps add to daily calorie budget (toggle),nutrition,should,clone-only,no,integration advantage
+Read body composition from Apple Health/Health Connect (any smart scale),progress,should,FITINDEX,no,brand-agnostic
+Direct Bluetooth scale pairing,progress,skip,FITINDEX,skip,proprietary protocol; use Health instead
+Body fat estimate without scale (US Navy formula),progress,should,clone-only,no,label as estimate
+Weight + body fat goals with trend charts (7-day moving average),progress,must,FITINDEX,no,
+Family profiles on one account,account,could,FITINDEX,no,
+Katch-McArdle calorie target when body fat known,nutrition,should,clone-only,no,
+Muscle-loss alert (lean mass dropping),progress,could,clone-only,no,
