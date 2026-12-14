@@ -1,0 +1,94 @@
+source_id,name_ar,setting,met
+Barbell_Bench_Press_-_Medium_Grip,بنش برس بالبار,gym,
+Barbell_Incline_Bench_Press_-_Medium_Grip,بنش مائل بالبار,gym,
+Decline_Barbell_Bench_Press,بنش منحدر بالبار,gym,
+Dumbbell_Bench_Press,بنش برس بالدمبل,both,
+Close-Grip_Barbell_Bench_Press,بنش قبضة ضيقة,gym,
+Dumbbell_Flyes,تفتيح صدر بالدمبل,both,
+Incline_Dumbbell_Flyes,تفتيح صدر مائل بالدمبل,both,
+Cable_Crossover,كروس أوفر بالكيبل,gym,
+Butterfly,جهاز الفراشة (بك دك),gym,
+Pushups,تمرين الضغط,home,3.8
+Pushups_Close_and_Wide_Hand_Positions,ضغط بقبضة ضيقة وواسعة,home,3.8
+Decline_Push-Up,ضغط منحدر,home,3.8
+Incline_Push-Up,ضغط مائل,home,3.8
+Dips_-_Chest_Version,متوازي للصدر,gym,
+Dips_-_Triceps_Version,متوازي للترايسبس,gym,
+Bench_Dips,غطس على البنش,both,
+Barbell_Squat,سكوات بالبار,gym,
+Barbell_Full_Squat,سكوات كامل بالبار,gym,
+Bodyweight_Squat,سكوات بوزن الجسم,home,5.0
+Goblet_Squat,سكوات الكأس,both,
+Dumbbell_Squat,سكوات بالدمبل,both,
+Barbell_Hack_Squat,هاك سكوات بالبار,gym,
+Leg_Press,ضغط الأرجل (ليق برس),gym,
+Leg_Extensions,تمديد الأرجل (ليق إكستنشن),gym,
+Lying_Leg_Curls,ثني الأرجل مستلقيًا,gym,
+Seated_Leg_Curl,ثني الأرجل جالسًا,gym,
+Barbell_Lunge,طعنات بالبار,gym,
+Dumbbell_Lunges,طعنات بالدمبل,both,
+Bodyweight_Walking_Lunge,طعنات مشي بوزن الجسم,home,
+Barbell_Hip_Thrust,هيب ثرست بالبار,gym,
+Single_Leg_Glute_Bridge,جسر الأرداف بساق واحدة,home,
+Standing_Calf_Raises,رفع السمانة واقفًا,both,
+Seated_Calf_Raise,رفع السمانة جالسًا,gym,
+Barbell_Deadlift,ديدلفت بالبار,gym,
+Romanian_Deadlift,ديدلفت روماني,gym,
+Kettlebell_One-Legged_Deadlift,ديدلفت بساق واحدة بالكيتل بل,both,
+Bent_Over_Barbell_Row,تجديف منحني بالبار,gym,
+Bent_Over_Two-Dumbbell_Row,تجديف منحني بالدمبل,both,
+Seated_Cable_Rows,تجديف جالس بالكيبل,gym,
+Wide-Grip_Lat_Pulldown,سحب أمامي قبضة واسعة,gym,
+Close-Grip_Front_Lat_Pulldown,سحب أمامي قبضة ضيقة,gym,
+V-Bar_Pulldown,سحب بمقبض V,gym,
+Straight-Arm_Pulldown,سحب بذراع مستقيمة,gym,
+Pullups,عقلة,both,8.0
+Chin-Up,عقلة بقبضة معكوسة,both,8.0
+Band_Assisted_Pull-Up,عقلة بمساعدة المطاط,both,
+Face_Pull,فيس بول,gym,
+Barbell_Shrug,ترابيس بالبار (شرق),gym,
+Dumbbell_Shrug,ترابيس بالدمبل (شرق),both,
+Barbell_Shoulder_Press,ضغط أكتاف بالبار,gym,
+Dumbbell_Shoulder_Press,ضغط أكتاف بالدمبل,both,
+Arnold_Dumbbell_Press,ضغط أرنولد,both,
+Side_Lateral_Raise,رفرفة جانبي,both,
+Reverse_Flyes,رفرفة خلفي,both,
+Front_Dumbbell_Raise,رفرفة أمامي بالدمبل,both,
+Barbell_Curl,بايسبس بالبار,gym,
+Dumbbell_Bicep_Curl,بايسبس بالدمبل,both,
+Hammer_Curls,بايسبس مطرقة,both,
+Concentration_Curls,بايسبس تركيز,both,
+Preacher_Curl,بايسبس على الكرسي (بريتشر),gym,
+Triceps_Pushdown,ترايسبس سحب للأسفل بالكيبل,gym,
+Triceps_Pushdown_-_Rope_Attachment,ترايسبس بالحبل,gym,
+EZ-Bar_Skullcrusher,سكل كراشر بالبار زد,gym,
+Cable_Rope_Overhead_Triceps_Extension,ترايسبس خلف الرأس بالحبل,gym,
+Plank,بلانك,home,3.0
+Crunches,كرنش البطن,home,3.0
+Sit-Up,الجلوس من الاستلقاء,home,3.0
+Russian_Twist,الدوران الروسي,home,3.0
+Hanging_Leg_Raise,رفع الأرجل معلقًا,gym,
+Flat_Bench_Lying_Leg_Raise,رفع الأرجل مستلقيًا,home,
+Cable_Crunch,كرنش بالكيبل,gym,
+Dead_Bug,ديد بق,home,2.8
+Superman,سوبرمان,home,2.8
+Mountain_Climbers,متسلق الجبل,home,8.0
+Burpees,بيربي,home,8.0
+Jumping_Jacks,جمبينغ جاك,home,7.7
+Rope_Jumping,نط الحبل,home,11.8
+One-Arm_Kettlebell_Swings,أرجحة الكيتل بل بيد واحدة,both,9.8
+Walking_Treadmill,مشي على السير,gym,4.3
+Jogging_Treadmill,هرولة على السير,gym,7.0
+Running_Treadmill,جري على السير,gym,9.8
+Bicycling_Stationary,دراجة ثابتة,both,6.8
+Bicycling,دراجة,outdoor,8.0
+Recumbent_Bike,دراجة بمسند ظهر,gym,5.5
+Rowing_Stationary,جهاز التجديف,gym,7.0
+Elliptical_Trainer,جهاز الإليبتكال,gym,5.0
+Stairmaster,جهاز الدرج,gym,9.0
+Step_Mill,جهاز الدرج المتحرك,gym,9.0
+Air_Bike,دراجة هوائية بالمراوح (أير بايك),gym,8.8
+Shadow_Boxing,ملاكمة الظل,home,6.0
+Battling_Ropes,حبال المعركة,gym,10.3
+Farmers_Walk,مشية المزارع,gym,6.0
+Trail_Running_Walking,جري/مشي في المسارات,outdoor,6.0

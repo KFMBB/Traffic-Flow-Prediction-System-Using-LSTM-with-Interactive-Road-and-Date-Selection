@@ -1,0 +1,3 @@
+.cache/
+build/foodfit.sqlite
+__pycache__/

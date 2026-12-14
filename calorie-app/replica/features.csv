@@ -1,0 +1,123 @@
+feature,area,priority,original,clone,notes
+Onboarding + daily kcal/macro target calc,onboarding,must,yes,no,Mifflin-St Jeor + activity
+Auth (Apple/Google/phone),account,must,yes,no,users complained about login bugs
+Food diary by meal,nutrition,must,yes,no,breakfast/lunch/dinner/snack
+Food search (AR/EN),nutrition,must,yes,no,fuzzy Arabic matching
+Serving units & quantity,nutrition,must,yes,no,
+Barcode scan,nutrition,must,yes,no,free in original; Open Food Facts
+Custom food entry,nutrition,must,yes,no,reviews: adding foods broke after update
+Restaurant menus (40+ chains),nutrition,should,yes,no,data must be sourced independently
+Water tracking,nutrition,should,yes,no,
+Weight log + chart,progress,must,yes,no,
+Reminders (meal/water/weight/activity),engagement,should,yes,no,local notifications
+Apple Health / Health Connect sync,integrations,should,yes,no,burned kcal adjusts target
+Recipes library (900+),content,could,yes,no,own content needed
+AI photo meal scan,ai,should,yes (Prime),no,vision LLM
+AI meal plan,ai,should,yes (Prime),no,LLM
+AI workout plan,ai,could,yes (Prime),no,LLM
+Exercise library (500+) + programs,fitness,should,yes,no,own videos needed
+Workout player (timer/rounds),fitness,should,yes,no,
+AI Trainer camera pose correction + rep count,fitness,could,yes,no,hardest; on-device pose model
+Challenges solo/friends/teams + leaderboard,social,could,yes,no,needs backend realtime
+Community feed,social,could,yes,no,moderation burden
+Trainer support (Prime),service,could,yes (Prime),no,human service
+Subscription monthly/yearly no trial,monetization,must,yes,no,StoreKit + Play Billing
+Arabic/English RTL,platform,must,yes,no,
+Original food database 120k,content,skip,yes,skip,owned data
+Original recipes/videos,content,skip,yes,skip,owned content
+Brand name and identity,brand,skip,yes,skip,trademark
+Interactive body map front/back (tap muscle),fitness-mw,must,MuscleWiki,no,own SVG
+Exercise list per muscle,fitness-mw,must,MuscleWiki,no,
+Equipment filter,fitness-mw,must,MuscleWiki,no,
+Difficulty filter,fitness-mw,should,MuscleWiki,no,
+Male/female demo videos,fitness-mw,should,MuscleWiki,no,content production cost
+Exercise detail: steps + primary/secondary muscles highlighted,fitness-mw,must,MuscleWiki,no,
+Workout/routine generator,fitness-mw,should,MuscleWiki (Premium),no,rule-based first then LLM
+Custom routine builder,fitness-mw,should,MuscleWiki,no,
+Set/rep/weight logger + rest timer,fitness-mw,should,MuscleWiki,no,
+1RM calculator,fitness-mw,could,MuscleWiki,no,
+Body measurements tracking,progress,should,MuscleWiki,no,
+MuscleWiki videos and body map art,content,skip,MuscleWiki,skip,owned; API forbids rehosting
+Quick add calories/macros,nutrition,must,MyFitnessPal,no,
+Copy meal/day + saved meals + recent/frequent,nutrition,must,MyFitnessPal,no,biggest tap saver
+Recipe builder + import from URL,nutrition,should,MyFitnessPal,no,recipe tables exist
+Voice logging (Saudi dialect),ai,should,MyFitnessPal (Premium),no,LLM parse to food entries
+Macro goals in grams/% and per meal,nutrition,should,MyFitnessPal (Premium),no,
+Net carbs / keto mode,nutrition,could,MyFitnessPal,no,
+Intermittent fasting + Ramadan mode,nutrition,should,MyFitnessPal (Premium),no,prayer-time based window; differentiator
+Meal planner + grocery list,nutrition,could,MyFitnessPal (Premium+),no,
+Garmin/Fitbit integrations,integrations,could,MyFitnessPal,no,
+Weekly/nutrient reports + CSV export,progress,should,MyFitnessPal (Premium),no,
+Friends + diary sharing,social,could,MyFitnessPal,no,
+Verified badge on foods,nutrition,must,MyFitnessPal,no,their weakness; use confidence/is_reviewed
+Step counter + distance + kcal (HealthKit/Health Connect),activity,must,StepsApp,no,
+Daily step goal ring + history charts,activity,must,StepsApp,no,
+Custom step goals,activity,must,StepsApp (Pro),no,free in clone
+Home/lock screen widgets,activity,should,StepsApp (Pro),no,native WidgetKit/Glance needed
+Apple Watch app + complication + GPS workouts,activity,could,StepsApp,no,separate watchOS target
+Workout intensity analysis (heart rate),activity,could,StepsApp (Pro),no,
+Step leaderboards daily/weekly + shared challenges,social,should,StepsApp,no,merge with challenges
+Streaks + motivational nudges,engagement,should,StepsApp,no,
+Steps add to daily calorie budget (toggle),nutrition,should,clone-only,no,integration advantage
+Read body composition from Apple Health/Health Connect (any smart scale),progress,should,FITINDEX,no,brand-agnostic
+Direct Bluetooth scale pairing,progress,skip,FITINDEX,skip,proprietary protocol; use Health instead
+Body fat estimate without scale (US Navy formula),progress,should,clone-only,no,label as estimate
+Weight + body fat goals with trend charts (7-day moving average),progress,must,FITINDEX,no,
+Family profiles on one account,account,could,FITINDEX,no,
+Katch-McArdle calorie target when body fat known,nutrition,should,clone-only,no,
+Muscle-loss alert (lean mass dropping),progress,could,clone-only,no,
+Daily health score (food+steps+sleep+water+workout),engagement,should,Withings,no,
+Sleep / resting HR / BP display from Health (read-only),integrations,should,Withings,no,display only; no interpretation
+Monthly + Ramadan shareable summary,engagement,should,Withings (Withings+),no,
+AI coach chat over user's own data,ai,should,Withings (Withings+),no,no diagnosis; guardrails
+Guided programs 4-8 weeks (weight/sleep/nutrition/activity),content,could,Withings (Withings+),no,
+Longevity scores,ai,skip,Withings (Withings+),skip,unsupported health claims
+Cardiologist ECG review / clinical BP,medical,skip,Withings,skip,medical device regulation (SFDA)
+Direct device pairing,integrations,skip,Withings,skip,use Apple Health / Health Connect as device layer
+Ready-made short workouts (7-min HIIT etc.),fitness,must,Seven,no,needs workout + workout_item tables
+Workout player with countdown + Arabic voice coach,fitness,must,Seven,no,
+Personalized plan by goal/level,fitness,should,Seven (7 Club),no,overlaps routine generator
+Forgiving streak (hearts),engagement,should,Seven,no,free in clone
+Badges + achievements,engagement,could,Seven (7 Club),no,
+Group workouts with friends,social,could,Seven,no,
+Low-impact/no-jump office workouts,fitness,should,clone-only,no,local fit
+Water goal from weight + activity + weather heat,nutrition,must,Water Reminder,no,heat adjustment is local differentiator
+Smart water reminders (wake-sleep interval; stop at goal),engagement,must,Water Reminder,no,
+Drink types with water/caffeine/sugar from DB,nutrition,should,Water Reminder,no,DB already has water_g and caffeine_mg
+Ramadan hydration schedule (iftar to suhoor),nutrition,should,clone-only,no,
+Daily caffeine total + 400mg warning,nutrition,could,clone-only,no,
+Water quick-add widget,engagement,should,Water Reminder (Premium),no,
+HRV-based recovery/stress trend from Apple Health (watch users),wellbeing,could,StressWatch,no,7-day trend only; wellness not medical
+High-stress nudge -> breathing exercise from DB,wellbeing,should,StressWatch,no,content exists in DB
+Mood check-in (5 faces),wellbeing,should,StressWatch,no,
+Stress/sleep vs eating insights (emotional eating),ai,should,clone-only,no,differentiator
+Readiness-adaptive activity goal,activity,should,Oura,no,bad sleep -> lower step goal + yoga suggestion
+Arabic AI advisor with personal plans,ai,should,Oura (membership),no,Oura Advisor is English-only
+Cycle-aware weight/calorie messaging (from Apple Health),wellbeing,could,Oura,no,on-device only; explicit consent; PDPL sensitive data
+Glucose/CGM meal response,medical,skip,Oura,skip,medical device
+Trying-to-conceive features,medical,skip,Oura,skip,medical claims
+Fasting mode: Ramadan + sunnah fasts + 16:8/18:6/OMAD/custom,nutrition,should,IF Tracker,no,extends Ramadan engine; hijri calendar
+Fasting timer with auto start/stop,nutrition,should,IF Tracker,no,
+Sunnah fasting reminders (Mon/Thu; white days; Arafah; Ashura; 6 Shawwal),engagement,should,clone-only,no,differentiator
+Fasting safety gate (pregnancy; T1 diabetes; under 18),safety,must,clone-only,no,required if fasting mode ships
+Body-stage claims (ketosis/autophagy timers),content,skip,IF Tracker,skip,unsupported claims
+Coach mode: trainer web dashboard + assign workout/meal plans + view client diaries (consented),b2b,could,Technogym/Mywellness,no,V2; distribution channel; design data model for sharing in V1
+Gym equipment QR/Bluetooth login,integrations,skip,Technogym,skip,vendor-specific; unreliable per reviews
+Class booking,b2b,skip,Technogym,skip,club systems
+Blood pressure daily log + Apple Health read/write + trends,health,must,owner,no,display only; emergency safety message
+Doctor PDF report (BP/glucose/weight 30/90 days),health,must,owner,no,
+Weekly weight report,progress,must,owner,no,
+Blood glucose (optional) + show next to preceding meal,health,should,owner,no,no insulin dosing
+Lab report upload + AI extraction + user confirmation + LOINC mapping,health,should,owner,no,V1.2; PDPL sensitive; legal review
+Strength log (sets/reps/weight) + progressive overload,fitness,must,owner,no,
+AI workout coach chat: session fitted to available gym time,ai,must,owner,no,V1.1; exercises only from DB
+AI coach voice during workout (done / how many left / swap exercise),ai,should,owner,no,V1.2; STT+TTS cost
+AI weekly workout plan + diet plan from local DB foods,ai,must,owner,no,V1.1; rule-checked
+GPS walk/run/ride tracking with route to Apple Health,activity,should,owner,no,V1.1; background location review
+Mood check-in: emotion grid (energy x feeling) + intensity + cause tags,wellbeing,must,owner,no,V1
+Mood journal note (text; voice later) with optional Face ID lock,wellbeing,must,owner,no,V1 text; encrypted on device
+Apple Health State of Mind read/write,integrations,should,owner,no,V1
+Energy level auto-estimate from HRV/RHR/sleep vs 14-day baseline + 1 nudge/day,wellbeing,should,owner,no,V1.2; energy only not emotion
+Mood vs food/sleep/exercise/fasting insights,ai,should,owner,no,V1.1; differentiator
+Mood-based action suggestion (breathing/walk),wellbeing,should,owner,no,V1.1; content in DB
+Persistent low-mood support message with official hotline,safety,must,owner,no,verify number with MoH
